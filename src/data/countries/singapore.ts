@@ -21,6 +21,16 @@ export const singaporeDossier: CountryDossier = {
     isSchengen: false,
     entryRequirement: "90 days visa-free for US passports; submit free SG Arrival Card (SGAC) within 3 days before arrival",
     extensionNote: "Note Singapore law: private condominium rentals require >= 3 consecutive months, whereas licensed serviced apartments allow 7–30+ day stays.",
+    retirementVisa: {
+      available: false,
+      programName: "No Retirement or Pensionado Visa Available",
+      category: "none",
+      minAgeNote: "Not applicable",
+      financialThreshold: "None — Global Investor Programme (GIP) requires SGD 10M+ business or fund investment",
+      dependentsNote: "Not applicable; US families stay up to 90 days visa-free with SG Arrival Card",
+      durationAndRenewal: "90 days visa-free per entry (tourist extensions rarely approved)",
+      factualNote: "Singapore restricts long-term residency to Employment Pass / ONE Pass holders, students, or ultra-high-net-worth GIP investors.",
+    },
     longStayOptions: [
       {
         name: "Employment Pass / ONE Pass",

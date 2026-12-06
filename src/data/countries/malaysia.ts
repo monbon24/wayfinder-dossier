@@ -21,10 +21,24 @@ export const malaysiaDossier: CountryDossier = {
     isSchengen: false,
     entryRequirement: "90 days visa-free for US passports; submit free Malaysia Digital Arrival Card (MDAC) within 3 days before arrival",
     extensionNote: "Seamless 1h flight or 4h ETS train north to Thailand or south to Singapore.",
+    retirementVisa: {
+      available: true,
+      programName: "Malaysia My Second Home (MM2H) & Sarawak-MM2H",
+      category: "retirement-passive-income",
+      minAgeNote: "Federal MM2H: 25+ · Sarawak S-MM2H: 30+",
+      financialThreshold: "Federal Silver: $150k USD FD + RM 600k home (Gold $500k / Plat $1M) · Sarawak S-MM2H: RM 500k FD + RM 15k/mo family income",
+      dependentsNote: "Covers spouse and unmarried dependent children (federal MM2H extends up to age 34)",
+      durationAndRenewal: "Federal: 5 / 15 / 20 yrs renewable · Sarawak S-MM2H: 5+5 yrs (10 yrs)",
+      factualNote: "Federal MM2H requires a residential purchase with 10-yr resale lock-in (up to 50% of FD withdrawable for home/education/medical); Sarawak S-MM2H makes property optional with 30 days/yr stay in Sarawak.",
+    },
     longStayOptions: [
       {
         name: "Malaysia My Second Home (MM2H — Silver/Gold/Platinum)",
-        summary: "Multi-year renewable residency via fixed-deposit bank requirements and qualifying property purchase tiers.",
+        summary: "Multi-year renewable residency requiring $150k/$500k/$1M USD fixed deposits and qualifying RM 600k–RM 2M residential property purchase.",
+      },
+      {
+        name: "Sarawak-MM2H (S-MM2H — 10-Year State Program)",
+        summary: "Age 30+ state track requiring RM 500k FD + RM 15k/mo family offshore income (or RM 200k liquid assets); property purchase optional.",
       },
       {
         name: "DE Rantau Nomad Pass",

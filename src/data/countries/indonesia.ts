@@ -23,7 +23,22 @@ export const indonesiaDossier: CountryDossier = {
       "30-day B1 e-VOA ($31–$32 USD / 500k IDR via evisa.imigrasi.go.id), All Indonesia Digital Declaration within 72h prior, and 150k IDR (~$9.50) Love Bali Tourist Levy.",
     extensionNote:
       "Extendable once inside Indonesia for 30 additional days (60 days total). Total stay cannot exceed 60 days on a tourist e-VOA without exiting or using a C1/B211A social/tourist visa (up to 180 days).",
+    retirementVisa: {
+      available: true,
+      programName: "Retirement KITAS (E33F) & Silver Hair Golden Visa (E33E)",
+      category: "pensionado",
+      minAgeNote: "E33F KITAS: 55+ · E33E Silver Hair Golden Visa: 60+",
+      financialThreshold: "E33F: ~$3,000/mo pension/passive income proof (agent-sponsored) · E33E Silver Hair: $50,000 USD Indonesian state-bank deposit",
+      dependentsNote: "Spouse eligible via dependent/retirement sponsorship; teen children typically require student KITAS or E33G Remote Worker family track",
+      durationAndRenewal: "E33F: 1-yr renewable up to 5 yrs (KITAP path) · E33E: 5-yr self-sponsored",
+      factualNote: "Neither retirement permit allows Indonesian employment; E33F compliance typically requires hiring local domestic assistance.",
+    },
     longStayOptions: [
+      {
+        name: "Retirement KITAS (E33F) & Silver Hair Visa (E33E)",
+        summary:
+          "Age 55+ E33F annual permit (~$3,000/mo pension proof) or age 60+ self-sponsored 5-yr E33E Golden Visa ($50k Indonesian state-bank deposit).",
+      },
       {
         name: "C1 (B211A) 60+60+60 Tourist Visa",
         summary:

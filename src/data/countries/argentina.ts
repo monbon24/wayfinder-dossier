@@ -21,10 +21,24 @@ export const argentinaDossier: CountryDossier = {
     isSchengen: false,
     entryRequirement: "90 days visa-free entry for US passports; no advance e-visa required",
     extensionNote: "Extendable once for 90 days at Migraciones or reset via Buquebus ferry across the Río de la Plata to Colonia/Montevideo, Uruguay.",
+    retirementVisa: {
+      available: true,
+      programName: "Visa Pensionado (Retiree) & Visa Rentista (Passive Income)",
+      category: "pensionado",
+      minAgeNote: "Pensionado: receiving permanent pension · Rentista: 18+",
+      financialThreshold: "5x Argentina SMVM minimum wage (~$1,200–$2,000 USD/mo, floats with wage updates)",
+      dependentsNote: "Covers legal spouse and unmarried minor children under 18 as dependents",
+      durationAndRenewal: "1-yr temporary residence, renewable up to 3 yrs; permanent residency after 3 yrs",
+      factualNote: "Visa Pensionado accepts US Social Security or institutional pensions with simpler paperwork than Rentista (which requires BCRA-channeled passive asset proof).",
+    },
     longStayOptions: [
       {
+        name: "Visa Pensionado (Retiree)",
+        summary: "Requires permanent government or private pension >= 5x SMVM (~$1,200–$2,000/mo equivalent) with simpler paperwork than Rentista.",
+      },
+      {
         name: "Visa Rentista (Passive Income)",
-        summary: "Requires documented stable foreign passive income/pension; renewable toward permanent residency.",
+        summary: "Requires documented stable foreign passive income >= 5x SMVM channeled via regulated financial channels; renewable toward permanent residency.",
       },
       {
         name: "Argentina Digital Nomad Visa",

@@ -21,6 +21,16 @@ export const sloveniaDossier: CountryDossier = {
     isSchengen: true,
     entryRequirement: "ETIAS authorization + 90 days per rolling 180-day Schengen window",
     extensionNote: "Shares Schengen 90/180 pool (note: neighboring Croatia is also Schengen; non-Schengen exits require Bosnia, Serbia, or Albania).",
+    retirementVisa: {
+      available: false,
+      programName: "No Retirement or Pensionado Visa Available",
+      category: "none",
+      minAgeNote: "Not applicable",
+      financialThreshold: "None — passive income or pensions alone do not grant Slovenian residence",
+      dependentsNote: "Not applicable; US citizens remain under the Schengen 90/180 tourist clock",
+      durationAndRenewal: "90 days per rolling 180-day Schengen window",
+      factualNote: "Stays over 90 days require local employment, university enrollment, EU Blue Card, or active Slovenian business ownership.",
+    },
     longStayOptions: [
       {
         name: "Temporary Residence (Employment / Study / Business)",

@@ -21,6 +21,16 @@ export const franceDossier: CountryDossier = {
     isSchengen: true,
     entryRequirement: "ETIAS authorization + 90 days per rolling 180-day Schengen window",
     extensionNote: "Furnished mid-term stays operate smoothly via expat-ready platforms (Lodgis, Paris Attitude) or Citadines/Adagio aparthotels.",
+    retirementVisa: {
+      available: true,
+      programName: "VLS-TS Visiteur (Long-Stay Retiree / Visitor Visa)",
+      category: "retirement-passive-income",
+      minAgeNote: "18+ (no age minimum)",
+      financialThreshold: "~€1,500/mo net SMIC floor per adult (~€3,000–€4,500+/mo recommended for family of 4)",
+      dependentsNote: "Covers spouse and accompanying minor children with sufficient passive funds and private health coverage",
+      durationAndRenewal: "1-yr renewable carte de séjour; permanent resident card path at 5 yrs",
+      factualNote: "Accepts pensions, retirement distributions, or savings; requires signed attestation not to take French employment.",
+    },
     longStayOptions: [
       {
         name: "VLS-TS Visiteur (Long-Stay Visitor)",

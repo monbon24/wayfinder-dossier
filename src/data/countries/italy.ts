@@ -21,6 +21,16 @@ export const italyDossier: CountryDossier = {
     isSchengen: true,
     entryRequirement: "ETIAS authorization + 90 days per rolling 180-day Schengen window",
     extensionNote: "Direct ferries from Bari/Brindisi cross into non-Schengen Albania (Sarandë/Durrës) in 8–10 hours.",
+    retirementVisa: {
+      available: true,
+      programName: "Elective Residence Visa (Visto per Residenza Elettiva)",
+      category: "retirement-passive-income",
+      minAgeNote: "18+ (retirees & independent passive-income households)",
+      financialThreshold: "~€31k–€32k/yr primary; couples ~€38k–€40k+/yr; family of 4 vetted higher by US consulates",
+      dependentsNote: "Covers spouse and minor children (exact multiplier subject to regional US consular discretion)",
+      durationAndRenewal: "1-yr renewable permit; EU long-term residency at 5 yrs",
+      factualNote: "Requires documented passive income (pensions, annuities, or property rentals—not active wages) plus registered 1-yr lease or deed.",
+    },
     longStayOptions: [
       {
         name: "Elective Residence Visa",

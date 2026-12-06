@@ -21,6 +21,16 @@ export const spainDossier: CountryDossier = {
     isSchengen: true,
     entryRequirement: "ETIAS authorization + 90 days per rolling 180-day Schengen window",
     extensionNote: "Mid-term stays >31 days use Spain's seasonal lease law (alquiler de temporada) without altering the 90/180 border limit.",
+    retirementVisa: {
+      available: true,
+      programName: "Non-Lucrative Residence Visa (NLV)",
+      category: "retirement-passive-income",
+      minAgeNote: "18+ (no age minimum)",
+      financialThreshold: "€2,400/mo primary (400% IPREM) + €600/dependent; €4,200/mo (€50,400/yr) family of 4",
+      dependentsNote: "Covers spouse and minor children (+100% IPREM / €600/mo each)",
+      durationAndRenewal: "1 yr initial, renewed 2 + 2 yrs; permanent residency at 5 yrs",
+      factualNote: "Accepts pensions, passive income, or equivalent liquid savings; all local and remote employment prohibited.",
+    },
     longStayOptions: [
       {
         name: "Non-Lucrative Residence Visa (NLV)",

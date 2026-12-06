@@ -21,6 +21,16 @@ export const southKoreaDossier: CountryDossier = {
     isSchengen: false,
     entryRequirement: "90 days visa-free for US passports (check K-ETA exemption/status before departure)",
     extensionNote: "Fast high-speed ferry from Busan to Fukuoka (Japan) and frequent flights to Tokyo/Taipei.",
+    retirementVisa: {
+      available: false,
+      programName: "No Dedicated Retirement or Pensionado Visa",
+      category: "none",
+      minAgeNote: "Not applicable (no passive-income pensioner track)",
+      financialThreshold: "Nearest long-stay: F-1-D Workcation requires >= 2x GNI (~$66k+/yr active remote employment)",
+      dependentsNote: "F-1-D permits accompanying spouse and minor children; passive retirees stay 90 days visa-free",
+      durationAndRenewal: "90 days visa-free per entry (or 1+1 yr on F-1-D for remote employees)",
+      factualNote: "South Korea has no standalone retirement visa; retirees either cycle 90-day visa-free stays or qualify via F-2/F-5 investor or points categories.",
+    },
     longStayOptions: [
       {
         name: "F-1-D Workcation (Digital Nomad) Visa",

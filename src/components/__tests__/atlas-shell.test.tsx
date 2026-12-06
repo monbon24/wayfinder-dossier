@@ -68,10 +68,24 @@ describe("AtlasShell — Dark Cartography UI, Overlays, Dossier Tabs & Touch Tar
     const user = userEvent.setup();
     render(<AtlasShell />);
 
+    // Default dossier (Portugal) displays dedicated retirement / pensionado pathway
+    expect(
+      screen.getByText(/Retirement \/ Pensionado Available/i)
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(/D7 Passive Income \/ Retirement Visa/i)
+    ).toBeInTheDocument();
+
     // Select Japan via globe mock button
     await user.click(screen.getByRole("button", { name: /Fly To Japan/i }));
     expect(
       screen.getByRole("heading", { name: /^Japan$/i })
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(/No Dedicated Retirement Visa \(Designated Activities Sightseeing Only\)/i)
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(/dependent children\/teens are explicitly excluded/i)
     ).toBeInTheDocument();
 
     // Switch inspection month to November (11)

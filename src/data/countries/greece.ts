@@ -21,6 +21,16 @@ export const greeceDossier: CountryDossier = {
     isSchengen: true,
     entryRequirement: "ETIAS authorization + 90 days per rolling 180-day Schengen window",
     extensionNote: "Pairs smoothly with Albania right across the northwestern land/ferry border for 90-day Schengen resets.",
+    retirementVisa: {
+      available: true,
+      programName: "Financially Independent Person (FIP) Residence Permit",
+      category: "retirement-passive-income",
+      minAgeNote: "18+ (no age minimum)",
+      financialThreshold: "€3,500/mo primary; €5,250/mo (€63,000/yr) couple + 2 children (or 3x annual savings)",
+      dependentsNote: "Covers spouse (+20% / €700) and children under 18 (+15% / €525 each)",
+      durationAndRenewal: "3-yr permit (renewable); EU long-term residency after 5 yrs",
+      factualNote: "Satisfied via pension/passive income or lump-sum savings (3x annual threshold); local employment prohibited.",
+    },
     longStayOptions: [
       {
         name: "Financially Independent Person (FIP) Visa",

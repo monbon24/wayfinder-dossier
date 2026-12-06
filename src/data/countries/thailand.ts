@@ -21,14 +21,28 @@ export const thailandDossier: CountryDossier = {
     isSchengen: false,
     entryRequirement: "60 days visa-free for US passports; complete Thailand Digital Arrival Card (TDAC) before arrival",
     extensionNote: "Extendable once for 30 additional days (90 total) at any Immigration office (~1,900 THB / $56 USD).",
+    retirementVisa: {
+      available: true,
+      programName: "LTR Wealthy Pensioner (10-Yr) & Non-Immigrant O / O-A Retirement",
+      category: "pensionado",
+      minAgeNote: "50 years old and above",
+      financialThreshold: "LTR: $80k/yr passive/pension (or $40k + $250k investment) · Non-O/O-A: 800k THB (~$23k) bank deposit OR 65k THB/mo (~$1,900/mo)",
+      dependentsNote: "LTR covers spouse + children under 20; standard Non-O / O-A does NOT include dependent children or spouses under 50",
+      durationAndRenewal: "LTR: 10 yrs (5+5) · Non-O/O-A: 1 yr renewable annually · Non-O-X: 5+5 yrs",
+      factualNote: "For a family of 4 with teens, LTR Wealthy Pensioner or Destination Thailand Visa (DTV) accommodates family dependents cleanly, whereas standard O-A requires each adult 50+ to qualify individually.",
+    },
     longStayOptions: [
+      {
+        name: "LTR — Wealthy Pensioner Visa (10-Year)",
+        summary: "Age 50+ visa requiring $80k/yr passive income (or $40k + $250k Thai investment) plus $50k health coverage; covers spouse and children under 20.",
+      },
       {
         name: "Destination Thailand Visa (DTV)",
         summary: "5-year multiple-entry visa (180 days per entry) for remote workers OR Muay Thai / Thai culinary soft-power courses; requires 500,000 THB (~$14.5k) savings.",
       },
       {
-        name: "Non-Immigrant O-A Retirement Visa",
-        summary: "Available for applicants age 50+ meeting bank/pension thresholds (~800,000 THB or 65,000 THB/mo).",
+        name: "Non-Immigrant O / O-A / O-X Retirement Visa",
+        summary: "Age 50+ annual/5-yr track (~800,000 THB bank deposit or 65,000 THB/mo pension); does not automatically cover dependent children or under-50 spouses.",
       },
     ],
     nearbyNonSchengenHubs: [],

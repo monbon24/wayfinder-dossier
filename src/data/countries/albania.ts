@@ -21,10 +21,24 @@ export const albaniaDossier: CountryDossier = {
     isSchengen: false,
     entryRequirement: "365 days (1 full year) visa-free entry for US passports; valid passport with 3+ months validity",
     extensionNote: "Non-Schengen territory: spending 90 consecutive days in Albania resets your rolling 180-day Schengen clock. To reset the 365-day Albanian clock, depart for at least 90 days.",
+    retirementVisa: {
+      available: true,
+      programName: "Type D Pensioner Residence Permit (Article 85)",
+      category: "pensionado",
+      minAgeNote: "Statutory retiree receiving permanent pension",
+      financialThreshold: "1,200,000 ALL/yr (~$14,000 USD/yr or ~$1,090/mo) annual pension income",
+      dependentsNote: "Spouse and minor children eligible via family reunification after principal approval",
+      durationAndRenewal: "1-yr permit, renewable annually; permanent residency after 5 yrs",
+      factualNote: "Requires transferring pension into a local Albanian bank account, 1-yr notarized lease, health insurance, and apostilled police clearance. US citizens also get 365 days visa-free.",
+    },
     longStayOptions: [
       {
-        name: "Unique Permit (Digital Nomad / Pensioner)",
-        summary: "Residency permit beyond 1 year for retirees or remote workers with documented foreign income and local lease.",
+        name: "Type D Pensioner Residence Permit (Article 85)",
+        summary: "1-year renewable permit requiring 1,200,000 ALL/yr (~$14k USD/yr) pension deposited to a local Albanian bank account and 1-year lease.",
+      },
+      {
+        name: "Unique Permit (Digital Nomad / Mobile Worker)",
+        summary: "Residency permit beyond 1 year for remote workers with documented foreign employment income and local lease.",
       },
     ],
     nearbyNonSchengenHubs: ["United Kingdom (London / Scotland)"],

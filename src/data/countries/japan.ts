@@ -21,6 +21,16 @@ export const japanDossier: CountryDossier = {
     isSchengen: false,
     entryRequirement: "90 days visa-free for US passports; register Visit Japan Web QR prior to arrival",
     extensionNote: "Tourist entries cannot routinely be extended inside Japan; direct ferries/flights link Fukuoka/Osaka to Busan/Seoul.",
+    retirementVisa: {
+      available: false,
+      programName: "No Dedicated Retirement Visa (Designated Activities Sightseeing Only)",
+      category: "wealth-deposit-long-stay",
+      minAgeNote: "18+ (no senior pensionado category)",
+      financialThreshold: "¥30M JPY (~$195k USD) liquid savings held 6+ months + private medical coverage",
+      dependentsNote: "Covers accompanying spouse ONLY — dependent children/teens are explicitly excluded",
+      durationAndRenewal: "6 months initial, extendable once to 12 months max (non-renewable; must exit)",
+      factualNote: "Japan offers no renewable retirement or pensionado visa; families with teens use 90-day visa-free stays or Business Manager, work, or student routes.",
+    },
     longStayOptions: [
       {
         name: "Designated Activities (Long Stay for Sightseeing)",

@@ -23,6 +23,16 @@ export const vietnamDossier: CountryDossier = {
       "90-day e-Visa required prior to entry via evisa.gov.vn ($25 USD single-entry or $50 USD multiple-entry; ~3 business days processing).",
     extensionNote:
       "In-country extensions beyond 90 days are rarely approved; a border hop restarts a pre-approved 90-day e-Visa.",
+    retirementVisa: {
+      available: false,
+      programName: "No Retirement or Pensionado Visa Available",
+      category: "none",
+      minAgeNote: "Not applicable",
+      financialThreshold: "None — passive income or pensions do not qualify for a Vietnamese TRC",
+      dependentsNote: "Each family member holds an individual 90-day e-Visa ($25 single / $50 multi-entry)",
+      durationAndRenewal: "90-day e-Visa reset via brief exit to Thailand, Malaysia, or Singapore",
+      factualNote: "Vietnam does not issue retirement or passive-income permits; longer residence requires an Investor TRC (DT visa), work permit, or spousal sponsorship.",
+    },
     longStayOptions: [
       {
         name: "90-Day Multi-Entry E-Visa Cycle",

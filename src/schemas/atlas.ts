@@ -22,11 +22,28 @@ export const MonthlyClimateSchema = z.object({
   conditionsNote: z.string().min(1),
 });
 
+export const RetirementVisaSchema = z.object({
+  available: z.boolean(),
+  programName: z.string().min(1),
+  category: z.enum([
+    "pensionado",
+    "retirement-passive-income",
+    "wealth-deposit-long-stay",
+    "none",
+  ]),
+  minAgeNote: z.string().min(1),
+  financialThreshold: z.string().min(1),
+  dependentsNote: z.string().min(1),
+  durationAndRenewal: z.string().min(1),
+  factualNote: z.string().min(1),
+});
+
 export const VisaTelemetrySchema = z.object({
   usTouristMaxDays: z.number().int().positive(),
   isSchengen: z.boolean(),
   entryRequirement: z.string().min(1),
   extensionNote: z.string().min(1),
+  retirementVisa: RetirementVisaSchema,
   longStayOptions: z.array(
     z.object({
       name: z.string().min(1),
@@ -184,6 +201,7 @@ export const ExportPayloadSchema = z.object({
 
 export type VerifiedPhoto = z.infer<typeof VerifiedPhotoSchema>;
 export type MonthlyClimate = z.infer<typeof MonthlyClimateSchema>;
+export type RetirementVisa = z.infer<typeof RetirementVisaSchema>;
 export type VisaTelemetry = z.infer<typeof VisaTelemetrySchema>;
 export type CostBreakdown = z.infer<typeof CostBreakdownSchema>;
 export type MicroLocation = z.infer<typeof MicroLocationSchema>;

@@ -21,6 +21,16 @@ export const unitedKingdomDossier: CountryDossier = {
     isSchengen: false,
     entryRequirement: "UK Electronic Travel Authorisation (ETA, £10 / ~$13 USD) required prior to arrival; up to 6 months stay",
     extensionNote: "Zero Schengen 90/180 clock burn; 2h15m Eurostar St Pancras–Paris Gare du Nord link.",
+    retirementVisa: {
+      available: false,
+      programName: "No Retirement or Pensionado Visa Available",
+      category: "none",
+      minAgeNote: "Not applicable (legacy Retired Person of Independent Means visa closed)",
+      financialThreshold: "None — passive income alone does not qualify for UK residency",
+      dependentsNote: "Not applicable; US families visit visa-free up to 180 days per entry with UK ETA (£10)",
+      durationAndRenewal: "UK ETA valid 2 years for multiple stays up to 6 months each",
+      factualNote: "Stays exceeding 6 months require Skilled Worker, Global Talent, Student, or British family/ancestry routes.",
+    },
     longStayOptions: [
       {
         name: "Global Talent / Skilled Worker Visa",

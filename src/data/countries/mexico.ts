@@ -21,14 +21,24 @@ export const mexicoDossier: CountryDossier = {
     isSchengen: false,
     entryRequirement: "Forma Migratoria Múltiple (FMM) — up to 180 days granted at airport immigration for US passports",
     extensionNote: "Verify stamped number of days at immigration kiosk/desk; overstays incur fines upon exit.",
+    retirementVisa: {
+      available: true,
+      programName: "Residencia Temporal / Permanente (Pensionado / Economic Solvency)",
+      category: "pensionado",
+      minAgeNote: "Temporary: any age · Direct Permanent: typically retired/pensioned profile",
+      financialThreshold: "Temp: 680x UMA (~$4,200–$4,700/mo) or ~$71k–$76k savings · Perm: 1,140x UMA (~$7,100–$7,400/mo) or ~$280k–$300k savings",
+      dependentsNote: "Covers spouse and minor children (+~220x UMA/mo per dependent at consular discretion)",
+      durationAndRenewal: "Temporary: 1 to 4 yrs then converts to Permanent · Permanent: indefinite (no renewals)",
+      factualNote: "Calculated using Mexico's annual UMA index; exact USD thresholds vary slightly across US Mexican consulates.",
+    },
     longStayOptions: [
       {
         name: "Temporary Resident Visa (Residencia Temporal)",
-        summary: "1–4 year residency via documented monthly pension (~$4,300+ USD/mo) or savings through a US Mexican consulate.",
+        summary: "1–4 year residency via 680x UMA monthly pension/income (~$4,200–$4,700 USD/mo) or ~$71k–$76k liquid savings through a US Mexican consulate.",
       },
       {
         name: "Permanent Resident Visa (Residencia Permanente)",
-        summary: "Retiree track with higher pension/savings qualification eliminating annual renewals.",
+        summary: "Direct retiree track requiring 1,140x UMA monthly pension (~$7,100–$7,400 USD/mo) or ~$280k–$300k savings, with zero annual renewals.",
       },
     ],
     nearbyNonSchengenHubs: [],

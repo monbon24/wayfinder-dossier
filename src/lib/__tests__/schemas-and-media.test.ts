@@ -70,6 +70,48 @@ describe("The Meridian Atlas — Country Schemas, Media Integrity & Zero-Spin In
     }
   });
 
+  it("documents verified retirement/pensionado visa telemetry across all 18 countries", () => {
+    const retirementEligible = new Set([
+      "portugal",
+      "spain",
+      "italy",
+      "france",
+      "greece",
+      "albania",
+      "mexico",
+      "argentina",
+      "malaysia",
+      "thailand",
+      "philippines",
+      "indonesia",
+    ]);
+    const nonRetirement = new Set([
+      "united-kingdom",
+      "slovenia",
+      "japan",
+      "south-korea",
+      "singapore",
+      "vietnam",
+    ]);
+
+    for (const country of ALL_COUNTRIES) {
+      const rv = country.visa.retirementVisa;
+      expect(rv.programName.length, `Missing programName in ${country.slug}`).toBeGreaterThan(0);
+      expect(rv.minAgeNote.length, `Missing minAgeNote in ${country.slug}`).toBeGreaterThan(0);
+      expect(rv.financialThreshold.length, `Missing financialThreshold in ${country.slug}`).toBeGreaterThan(0);
+      expect(rv.dependentsNote.length, `Missing dependentsNote in ${country.slug}`).toBeGreaterThan(0);
+      expect(rv.durationAndRenewal.length, `Missing durationAndRenewal in ${country.slug}`).toBeGreaterThan(0);
+      expect(rv.factualNote.length, `Missing factualNote in ${country.slug}`).toBeGreaterThan(0);
+
+      if (retirementEligible.has(country.slug)) {
+        expect(rv.available, `${country.slug} should have retirementVisa.available = true`).toBe(true);
+      } else {
+        expect(nonRetirement.has(country.slug), `Unexpected slug ${country.slug}`).toBe(true);
+        expect(rv.available, `${country.slug} should have retirementVisa.available = false`).toBe(false);
+      }
+    }
+  });
+
   it("ensures every photograph URL originates from verified-media.json and uses https://", () => {
     const mediaMap = verifiedMedia as Record<string, { url: string; attribution: string }>;
     for (const country of ALL_COUNTRIES) {

@@ -21,10 +21,20 @@ export const portugalDossier: CountryDossier = {
     isSchengen: true,
     entryRequirement: "ETIAS authorization + 90 days per rolling 180-day Schengen window",
     extensionNote: "Shares the 90/180 pool across Schengen; border exit to UK or Albania required before day 90.",
+    retirementVisa: {
+      available: true,
+      programName: "D7 Passive Income / Retirement Visa",
+      category: "retirement-passive-income",
+      minAgeNote: "18+ (no age minimum)",
+      financialThreshold: "€920/mo primary (2026 min wage); ~€1,932/mo for couple + 2 children",
+      dependentsNote: "Covers spouse (+50%) and minor children (+30% each)",
+      durationAndRenewal: "2-yr initial permit, renewable 3 yrs; PR/citizenship path at 5 yrs",
+      factualNote: "Accepts pensions, Social Security, dividends, or rentals; requires 12-month local lease and Portuguese NIF/bank account.",
+    },
     longStayOptions: [
       {
         name: "D7 Passive Income Residence Visa",
-        summary: "Requires documented recurring pension/passive income above Portuguese minimum wage (~EUR 870/mo primary + dependent add-ons) plus 12-month local lease.",
+        summary: "Requires documented recurring pension/passive income above Portuguese minimum wage (~EUR 920/mo primary, ~EUR 1,932/mo for family of 4) plus 12-month local lease.",
       },
       {
         name: "D8 Digital Nomad Residence Visa",

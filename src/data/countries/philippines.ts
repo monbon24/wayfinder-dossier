@@ -23,6 +23,16 @@ export const philippinesDossier: CountryDossier = {
       "30 days visa-free for US passports; complete mandatory free eTravel arrival registration (etravel.gov.ph) within 72h prior.",
     extensionNote:
       "Seamless in-country Bureau of Immigration extensions: first 29-day waiver costs ~3,030 PHP (~$53), extendable every 1–2 months up to 36 months total (ACR I-Card required past day 59).",
+    retirementVisa: {
+      available: true,
+      programName: "SRRV Classic (Special Resident Retiree's Visa — PRA)",
+      category: "pensionado",
+      minAgeNote: "40+ years old (expanded PRA tiers: 40–49 and 50+)",
+      financialThreshold: "Age 50+: $15k deposit + $800/$1,000/mo pension ($30k w/o) · Age 40–49: $25k deposit + pension ($50k w/o)",
+      dependentsNote: "Covers spouse and unmarried children under 21 (additional deposit applies above 2 dependents)",
+      durationAndRenewal: "Indefinite lifetime multiple-entry residency; PRA ID card renewed every 2 yrs ($360/yr)",
+      factualNote: "Zero minimum physical stay requirement; one-time ~$1,500 principal processing fee. Standard tourist extensions also run up to 36 months in-country.",
+    },
     longStayOptions: [
       {
         name: "Rolling Tourist Extensions (up to 36 Months)",
@@ -32,7 +42,7 @@ export const philippinesDossier: CountryDossier = {
       {
         name: "SRRV (Special Resident Retiree's Visa)",
         summary:
-          "Lifetime multiple-entry residency via Philippine Retirement Authority deposit ($10k–$20k depending on pension status).",
+          "Lifetime multiple-entry residency for ages 40+ via PRA bank deposit ($15k–$25k with pension, $30k–$50k without) and zero minimum annual stay.",
       },
     ],
     nearbyNonSchengenHubs: [],

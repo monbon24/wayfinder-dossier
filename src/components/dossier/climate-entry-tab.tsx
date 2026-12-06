@@ -27,6 +27,16 @@ export function ClimateEntryTab({
   const activeClimate =
     country.climateByMonth.find((m) => m.month === selectedMonth) ??
     country.climateByMonth[0];
+  const { retirementVisa } = country.visa;
+
+  const retirementCategoryLabel =
+    retirementVisa.category === "pensionado"
+      ? "Pensionado"
+      : retirementVisa.category === "retirement-passive-income"
+        ? "Retirement / Passive Income"
+        : retirementVisa.category === "wealth-deposit-long-stay"
+          ? "Savings Long-Stay"
+          : "No Dedicated Program";
 
   return (
     <div className="space-y-4">
@@ -151,6 +161,19 @@ export function ClimateEntryTab({
               <Badge variant="champagne" className="font-mono">
                 Max Tourist: {country.visa.usTouristMaxDays} days
               </Badge>
+              {retirementVisa.available ? (
+                <Badge variant="emerald" className="font-mono">
+                  Retirement / Pensionado Available
+                </Badge>
+              ) : retirementVisa.category === "wealth-deposit-long-stay" ? (
+                <Badge variant="amber" className="font-mono">
+                  Savings Long-Stay Only
+                </Badge>
+              ) : (
+                <Badge variant="default" className="font-mono">
+                  No Dedicated Retirement Visa
+                </Badge>
+              )}
             </div>
           </div>
         </CardHeader>
@@ -164,6 +187,69 @@ export function ClimateEntryTab({
             </p>
             <p className="mt-1 text-xs text-slate-400">
               {country.visa.extensionNote}
+            </p>
+          </div>
+
+          <div className="space-y-2.5 rounded-lg border border-white/10 bg-[#0A0E14] p-3.5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="font-mono text-xs uppercase tracking-wider text-slate-400">
+                Retirement / Pensionado Visa Pathway
+              </div>
+              <Badge
+                variant={
+                  retirementVisa.available
+                    ? "emerald"
+                    : retirementVisa.category === "wealth-deposit-long-stay"
+                      ? "amber"
+                      : "default"
+                }
+                className="font-mono text-[11px]"
+              >
+                {retirementCategoryLabel}
+              </Badge>
+            </div>
+
+            <div className="text-sm font-semibold text-[#E3C78F]">
+              {retirementVisa.programName}
+            </div>
+
+            <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="rounded-md border border-white/10 bg-[#121822]/70 p-2.5">
+                <div className="font-mono text-[10px] uppercase tracking-wider text-slate-400">
+                  Min Age
+                </div>
+                <div className="mt-1 text-xs text-slate-200">
+                  {retirementVisa.minAgeNote}
+                </div>
+              </div>
+              <div className="rounded-md border border-white/10 bg-[#121822]/70 p-2.5">
+                <div className="font-mono text-[10px] uppercase tracking-wider text-slate-400">
+                  Financial Threshold
+                </div>
+                <div className="mt-1 text-xs text-slate-200">
+                  {retirementVisa.financialThreshold}
+                </div>
+              </div>
+              <div className="rounded-md border border-white/10 bg-[#121822]/70 p-2.5">
+                <div className="font-mono text-[10px] uppercase tracking-wider text-slate-400">
+                  Family / Dependents
+                </div>
+                <div className="mt-1 text-xs text-slate-200">
+                  {retirementVisa.dependentsNote}
+                </div>
+              </div>
+              <div className="rounded-md border border-white/10 bg-[#121822]/70 p-2.5">
+                <div className="font-mono text-[10px] uppercase tracking-wider text-slate-400">
+                  Duration &amp; Renewal
+                </div>
+                <div className="mt-1 text-xs text-slate-200">
+                  {retirementVisa.durationAndRenewal}
+                </div>
+              </div>
+            </div>
+
+            <p className="text-xs text-slate-300">
+              {retirementVisa.factualNote}
             </p>
           </div>
 
@@ -181,7 +267,7 @@ export function ClimateEntryTab({
 
           <div className="space-y-2">
             <div className="font-mono text-xs uppercase tracking-wider text-slate-400">
-              Long-Stay / Retirement / Nomad Reference Pathways
+              Additional Long-Stay, Retirement &amp; Nomad Pathways
             </div>
             <div className="grid grid-cols-1 gap-2 md:grid-cols-2">
               {country.visa.longStayOptions.map((opt) => (
