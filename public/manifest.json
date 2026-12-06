@@ -1,6 +1,6 @@
 {
-  "name": "The Meridian Atlas",
-  "short_name": "Meridian Atlas",
+  "name": "Wayfinder Dossier",
+  "short_name": "Wayfinder",
   "description": "Zero-spin Reference & Scenario Telemetry Atlas for multi-year family slow-travel retirement planning.",
   "start_url": "/",
   "display": "standalone",

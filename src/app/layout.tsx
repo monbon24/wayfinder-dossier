@@ -27,14 +27,14 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "The Meridian Atlas — Reference & Scenario Telemetry",
+  title: "Wayfinder Dossier — Reference & Scenario Telemetry",
   description:
     "Self-contained Reference & Scenario Telemetry Atlas for multi-year family slow-travel retirement planning.",
   manifest: "/manifest.json",
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",
-    title: "Meridian Atlas",
+    title: "Wayfinder Dossier",
   },
   icons: {
     icon: [

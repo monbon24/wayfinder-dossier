@@ -1,4 +1,4 @@
-# The Meridian Atlas
+# Wayfinder Dossier
 
 A self-contained, zero-spin **Reference & Scenario Telemetry Atlas** for multi-year family slow-travel retirement planning (2 adults, 2 youth/teens), built with **Next.js (App Router)**, **React**, **TypeScript**, **Tailwind CSS**, **Framer Motion**, **`react-globe.gl` + Three.js**, **Zustand**, and **Zod**.
 
@@ -41,13 +41,13 @@ npm run sync:media
 
 1. Open the deployed Vercel URL in **Safari** on your iPad or iPhone.
 2. Tap the **Share** icon.
-3. Tap **Add to Home Screen** to install **Meridian Atlas** with its dark-mode obsidian & champagne app icon.
+3. Tap **Add to Home Screen** to install **Wayfinder Dossier** with its dark-mode obsidian & champagne app icon.
 
 ---
 
 ## Running Locally & Testing
 
-> **Windows + Google Drive Note:** If this folder resides under `G:\My Drive\...`, copy the folder to a local NTFS drive (such as `C:\Projects\the-meridian-atlas`) before running `npm install --legacy-peer-deps`, because Google Drive's virtual `G:\` drive blocks `npm` tarball extraction in `node_modules`.
+> **Windows + Google Drive Note:** If this folder resides under `G:\My Drive\...`, copy the folder to a local NTFS drive (such as `C:\Projects\wayfinder-dossier`) before running `npm install --legacy-peer-deps`, because Google Drive's virtual `G:\` drive blocks `npm` tarball extraction in `node_modules`.
 
 ```bash
 npm install --legacy-peer-deps
@@ -62,7 +62,7 @@ npm run dev     # Starts local development server at http://localhost:3000
 
 1. **Push to GitHub:** Create an empty repository on GitHub, add it as `origin`, and push `main`:
    ```bash
-   git remote add origin https://github.com/<your-username>/the-meridian-atlas.git
+   git remote add origin https://github.com/monbon24/wayfinder-dossier.git
    git branch -M main
    git push -u origin main
    ```

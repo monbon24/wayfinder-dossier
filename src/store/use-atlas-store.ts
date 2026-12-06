@@ -519,7 +519,7 @@ export const useAtlasStore = create<AtlasState>()(
         }),
     }),
     {
-      name: "meridian-atlas-storage-v1",
+      name: "wayfinder-dossier-storage-v1",
       storage: createJSONStorage(() =>
         typeof window !== "undefined"
           ? window.localStorage

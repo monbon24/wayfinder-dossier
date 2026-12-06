@@ -28,7 +28,7 @@ function collectStrings(value: unknown, path = ""): Array<{ path: string; text: 
   return [];
 }
 
-describe("The Meridian Atlas — Country Schemas, Media Integrity & Zero-Spin Invariant", () => {
+describe("Wayfinder Dossier — Country Schemas, Media Integrity & Zero-Spin Invariant", () => {
   it("contains all 18 requested countries and validates every dossier against CountryDossierSchema", () => {
     const expectedSlugs = [
       "portugal",

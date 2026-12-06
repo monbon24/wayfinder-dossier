@@ -1,4 +1,4 @@
-const CACHE_NAME = "meridian-atlas-v1";
+const CACHE_NAME = "wayfinder-dossier-v1";
 
 self.addEventListener("install", (event) => {
   self.skipWaiting();

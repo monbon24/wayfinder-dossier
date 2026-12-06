@@ -1,7 +1,7 @@
 import { describe, it, expect, beforeEach } from "vitest";
 import { useAtlasStore } from "@/store/use-atlas-store";
 
-describe("The Meridian Atlas — Zustand Multi-Scenario Store & JSON Export/Import", () => {
+describe("Wayfinder Dossier — Zustand Multi-Scenario Store & JSON Export/Import", () => {
   beforeEach(() => {
     window.localStorage.clear();
     useAtlasStore.getState().resetToDefaults();

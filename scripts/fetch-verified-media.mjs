@@ -2,7 +2,7 @@
 import fs from "node:fs";
 import path from "node:path";
 
-const USER_AGENT = "TheMeridianAtlas/1.0 (https://github.com/meridian-atlas; planning-reference)";
+const USER_AGENT = "WayfinderDossier/1.0 (https://github.com/monbon24/wayfinder-dossier; planning-reference)";
 
 const MEDIA_TARGETS = [
   // Portugal

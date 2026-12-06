@@ -12,7 +12,7 @@ import { getIlluminatedLocations } from "@/lib/discovery";
 import { ALL_COUNTRIES, COUNTRY_BY_SLUG } from "@/data/countries";
 import type { ScenarioStop } from "@/schemas/atlas";
 
-describe("The Meridian Atlas — Budget & Rolling 180-Day Schengen Telemetry", () => {
+describe("Wayfinder Dossier — Budget & Rolling 180-Day Schengen Telemetry", () => {
   it("computes blended scenario monthly spend and cumulative surplus below $11,500 ceiling without blocking high-spend stops", () => {
     expect(DEFAULT_FINANCIAL_SETTINGS.monthlyIncomeCeilingUsd).toBe(11500);
     expect(DEFAULT_FINANCIAL_SETTINGS.targetMonthlySpendUsd).toBe(8000);

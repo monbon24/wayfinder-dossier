@@ -1,4 +1,4 @@
-# AGENTS.md — The Meridian Atlas Engineering & Editorial Invariants
+# AGENTS.md — Wayfinder Dossier Engineering & Editorial Invariants
 
 ## 1. Editorial Tone & Decision Philosophy
 - **Register:** Crisp, neutral, factual reference intelligence (architectural digest crossed with an aviation briefing).

@@ -151,7 +151,7 @@ export function AtlasShell() {
                 </div>
                 <div>
                   <h1 className="font-serif text-2xl tracking-tight text-slate-50">
-                    The Meridian Atlas
+                    Wayfinder Dossier
                   </h1>
                   <p className="font-mono text-[11px] uppercase tracking-wider text-slate-400">
                     Reference &amp; Scenario Telemetry · 18 Countries

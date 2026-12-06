@@ -41,7 +41,7 @@ describe("AtlasShell — Dark Cartography UI, Overlays, Dossier Tabs & Touch Tar
     render(<AtlasShell />);
 
     expect(
-      screen.getByRole("heading", { name: /The Meridian Atlas/i })
+      screen.getByRole("heading", { name: /Wayfinder Dossier/i })
     ).toBeInTheDocument();
     expect(screen.getAllByText(/\$11,500/i).length).toBeGreaterThanOrEqual(1);
     expect(screen.getAllByText(/\$8,000/i).length).toBeGreaterThanOrEqual(1);
