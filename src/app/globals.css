@@ -34,3 +34,22 @@
     @apply bg-[#0A0E14] text-slate-100 antialiased;
   }
 }
+
+.atlas-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.atlas-scrollbar::-webkit-scrollbar-track {
+  background: #0a0e14;
+  border-radius: 9999px;
+}
+
+.atlas-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(201, 169, 110, 0.32);
+  border-radius: 9999px;
+}
+
+.atlas-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(201, 169, 110, 0.58);
+}

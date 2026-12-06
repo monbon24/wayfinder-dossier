@@ -1,10 +1,15 @@
 import { describe, it, expect } from "vitest";
 import {
   DEFAULT_FINANCIAL_SETTINGS,
+  cascadeScenarioStops,
+  estimateRepositioningFlightUsd,
   evaluateScenarioTelemetry,
   evaluateRollingSchengen180,
+  getSmartInsertSuggestions,
+  stepDurationValue,
 } from "@/lib/telemetry";
-import { COUNTRY_BY_SLUG } from "@/data/countries";
+import { getIlluminatedLocations } from "@/lib/discovery";
+import { ALL_COUNTRIES, COUNTRY_BY_SLUG } from "@/data/countries";
 import type { ScenarioStop } from "@/schemas/atlas";
 
 describe("The Meridian Atlas — Budget & Rolling 180-Day Schengen Telemetry", () => {
@@ -169,5 +174,99 @@ describe("The Meridian Atlas — Budget & Rolling 180-Day Schengen Telemetry", (
     );
     expect(resetResult.peakSchengenDaysIn180).toBeLessThanOrEqual(90);
     expect(resetResult.isOverLimit).toBe(false);
+  });
+
+  it("cascades calendar months across Dec->Jan year rollovers, steps 2w/1m durations cleanly, and surfaces Visa-Reset Smart + suggestions", () => {
+    const steppedUp2w = stepDurationValue(
+      { durationUnit: "months", durationValue: 1 },
+      2,
+      "weeks"
+    );
+    expect(steppedUp2w).toEqual({ durationUnit: "weeks", durationValue: 6 });
+
+    const steppedTo2m = stepDurationValue(steppedUp2w, 2, "weeks");
+    expect(steppedTo2m).toEqual({ durationUnit: "months", durationValue: 2 });
+
+    const steppedDown2w = stepDurationValue(
+      { durationUnit: "months", durationValue: 1 },
+      -2,
+      "weeks"
+    );
+    expect(steppedDown2w).toEqual({ durationUnit: "weeks", durationValue: 2 });
+
+    const stops: ScenarioStop[] = [
+      {
+        id: "c1",
+        countrySlug: "portugal",
+        arrivalMonth: 11,
+        arrivalYear: 2030,
+        durationUnit: "months",
+        durationValue: 2,
+        repositioningFlightUsd: 2400,
+      },
+      {
+        id: "c2",
+        countrySlug: "spain",
+        arrivalMonth: 11,
+        arrivalYear: 2030,
+        durationUnit: "months",
+        durationValue: 1,
+        repositioningFlightUsd: 400,
+      },
+    ];
+
+    const cascaded = cascadeScenarioStops(stops, { month: 11, year: 2030 });
+    expect(cascaded[0].arrivalMonth).toBe(11);
+    expect(cascaded[0].arrivalYear).toBe(2030);
+    expect(cascaded[1].arrivalMonth).toBe(1);
+    expect(cascaded[1].arrivalYear).toBe(2031);
+
+    const smart = getSmartInsertSuggestions(
+      cascaded,
+      2,
+      COUNTRY_BY_SLUG,
+      ["japan"]
+    );
+    expect(smart.precedingSchengenDays).toBe(90);
+    expect(smart.needsSchengenReset).toBe(true);
+    expect(smart.shortlisted.map((s) => s.country.slug)).toContain("japan");
+    expect(smart.visaReset.some((v) => !v.country.visa.isSchengen)).toBe(true);
+    expect(
+      estimateRepositioningFlightUsd("portugal", "spain", COUNTRY_BY_SLUG)
+    ).toBe(400);
+  });
+
+  it("illuminates matching destinations for active Discovery Lenses with neutral matched signals and sorting", () => {
+    const litByCost = getIlluminatedLocations(
+      ALL_COUNTRIES,
+      ["mastery", "cost"],
+      3,
+      8000,
+      "cost"
+    );
+    expect(litByCost.length).toBeGreaterThan(0);
+    for (let i = 1; i < litByCost.length; i++) {
+      expect(litByCost[i].monthlySpendUsd).toBeGreaterThanOrEqual(
+        litByCost[i - 1].monthlySpendUsd
+      );
+    }
+    for (const item of litByCost) {
+      expect(item.monthlySpendUsd).toBeLessThanOrEqual(8000);
+      expect(item.matchedSignals).toHaveLength(2);
+    }
+
+    const litByTemp = getIlluminatedLocations(
+      ALL_COUNTRIES,
+      ["climate"],
+      3,
+      8000,
+      "temp"
+    );
+    expect(litByTemp.length).toBeGreaterThan(0);
+    for (let i = 1; i < litByTemp.length; i++) {
+      expect(litByTemp[i].climateHighF).toBeLessThanOrEqual(
+        litByTemp[i - 1].climateHighF
+      );
+    }
   });
 });

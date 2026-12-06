@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Plus } from "lucide-react";
+import { Plus, Star } from "lucide-react";
 import { FULL_MONTH_NAMES, formatUsd, getBaselineMonthlySpend } from "@/lib/telemetry";
 import type { CountryDossier } from "@/schemas/atlas";
 import { ClimateEntryTab } from "./climate-entry-tab";
@@ -18,20 +18,25 @@ export function CountryDossierPanel({
   country,
   selectedMonth,
   targetSpendUsd,
+  isShortlisted = false,
   onSelectMonth,
   onAddStop,
+  onToggleShortlist,
 }: {
   country: CountryDossier;
   selectedMonth: number;
   targetSpendUsd: number;
+  isShortlisted?: boolean;
   onSelectMonth: (month: number) => void;
   onAddStop: (countrySlug: string) => void;
+  onToggleShortlist?: (countrySlug: string) => void;
 }) {
   const baselineMonthly = getBaselineMonthlySpend(country);
   const vsTarget = baselineMonthly - targetSpendUsd;
 
   return (
     <motion.section
+      id="country-dossier-panel"
       key={country.slug}
       initial={{ opacity: 0, y: 6 }}
       animate={{ opacity: 1, y: 0 }}
@@ -90,14 +95,28 @@ export function CountryDossierPanel({
             </div>
           </div>
 
-          <Button
-            type="button"
-            onClick={() => onAddStop(country.slug)}
-            className="w-full sm:w-auto"
-          >
-            <Plus className="h-4 w-4" />
-            + Add Stop to Scenario
-          </Button>
+          <div className="flex flex-wrap gap-2">
+            {onToggleShortlist && (
+              <Button
+                type="button"
+                variant={isShortlisted ? "default" : "outline"}
+                onClick={() => onToggleShortlist(country.slug)}
+                aria-label={`${isShortlisted ? "Remove" : "Bookmark"} ${country.name} shortlist`}
+                className="flex-1 sm:flex-initial"
+              >
+                <Star className="h-4 w-4" />
+                {isShortlisted ? "Shortlisted" : "Shortlist"}
+              </Button>
+            )}
+            <Button
+              type="button"
+              onClick={() => onAddStop(country.slug)}
+              className="flex-1 sm:w-auto sm:flex-initial"
+            >
+              <Plus className="h-4 w-4" />
+              + Add Stop to Scenario
+            </Button>
+          </div>
         </div>
       </div>
 

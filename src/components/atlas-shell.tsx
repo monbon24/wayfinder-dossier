@@ -1,21 +1,31 @@
 "use client";
 
+import { useMemo, useState } from "react";
 import {
   Compass,
+  Eye,
   Hammer,
+  Plus,
   Sparkles,
+  Star,
   Thermometer,
   Utensils,
   Wallet,
+  X,
 } from "lucide-react";
 import { ALL_COUNTRIES, COUNTRY_BY_SLUG } from "@/data/countries";
+import {
+  type DiscoveryLens,
+  type DiscoverySortKey,
+  getIlluminatedLocations,
+} from "@/lib/discovery";
 import {
   MONTH_NAMES,
   evaluateRollingSchengen180,
   evaluateScenarioTelemetry,
   formatUsd,
 } from "@/lib/telemetry";
-import { type GlobeOverlay, useAtlasStore } from "@/store/use-atlas-store";
+import { useAtlasStore } from "@/store/use-atlas-store";
 import { CountryDossierPanel } from "@/components/dossier/country-dossier";
 import { MeridianGlobe } from "@/components/globe/meridian-globe";
 import { FinancialSettingsModal } from "@/components/settings/financial-settings";
@@ -24,7 +34,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 
 const OVERLAY_OPTIONS: Array<{
-  id: GlobeOverlay;
+  id: DiscoveryLens;
   label: string;
   icon: React.ReactNode;
 }> = [
@@ -55,19 +65,33 @@ const OVERLAY_OPTIONS: Array<{
   },
 ];
 
+const SORT_OPTIONS: Array<{ id: DiscoverySortKey; label: string }> = [
+  { id: "cost", label: "Cost" },
+  { id: "temp", label: "Temp" },
+  { id: "region", label: "Region" },
+];
+
 export function AtlasShell() {
   const {
     selectedCountrySlug,
     selectedMonth,
     activeOverlay,
+    activeLenses,
+    globeFocusTick,
+    shortlistSlugs,
     financialSettings,
     scenarios,
     activeScenarioId,
     setSelectedCountry,
+    focusCountryOnGlobe,
     setSelectedMonth,
-    setActiveOverlay,
+    toggleLens,
+    clearLenses,
+    toggleShortlist,
     addStopToActiveScenario,
   } = useAtlasStore();
+
+  const [lensSortBy, setLensSortBy] = useState<DiscoverySortKey>("cost");
 
   const activeCountry =
     COUNTRY_BY_SLUG[selectedCountrySlug] ?? ALL_COUNTRIES[0];
@@ -83,6 +107,36 @@ export function AtlasShell() {
     activeScenario.stops,
     COUNTRY_BY_SLUG
   );
+
+  const illuminatedLocations = useMemo(
+    () =>
+      getIlluminatedLocations(
+        ALL_COUNTRIES,
+        activeLenses,
+        selectedMonth,
+        financialSettings.targetMonthlySpendUsd,
+        lensSortBy
+      ),
+    [
+      activeLenses,
+      selectedMonth,
+      financialSettings.targetMonthlySpendUsd,
+      lensSortBy,
+    ]
+  );
+
+  const illuminatedSlugs = useMemo(
+    () => illuminatedLocations.map((loc) => loc.country.slug),
+    [illuminatedLocations]
+  );
+
+  const openDossierPanel = (slug: string) => {
+    setSelectedCountry(slug);
+    const el = document.getElementById("country-dossier-panel");
+    if (el && typeof el.scrollIntoView === "function") {
+      el.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  };
 
   return (
     <div className="min-h-screen bg-[#0A0E14] text-slate-100">
@@ -189,7 +243,7 @@ export function AtlasShell() {
       {/* Main Workspace: 1-col Mobile → Split Cartography + Dossier Desktop */}
       <main className="mx-auto max-w-[1440px] space-y-6 px-4 py-6 sm:px-6">
         <div className="grid grid-cols-1 gap-6 xl:grid-cols-12">
-          {/* Left Column: 3D Discovery Globe + Overlays + Country Selector */}
+          {/* Left Column: 3D Discovery Globe + Overlays + Illuminated List */}
           <div className="space-y-4 xl:col-span-5">
             <div className="rounded-2xl border border-white/10 bg-[#121822] p-4 shadow-xl">
               <div className="mb-3 flex items-center justify-between">
@@ -206,27 +260,48 @@ export function AtlasShell() {
                 selectedCountrySlug={activeCountry.slug}
                 selectedMonth={selectedMonth}
                 activeOverlay={activeOverlay}
+                activeLenses={activeLenses}
+                illuminatedSlugs={illuminatedSlugs}
+                focusTick={globeFocusTick}
+                shortlistSlugs={shortlistSlugs}
                 activeStops={activeScenario.stops}
-                onSelectCountry={setSelectedCountry}
+                onSelectCountry={focusCountryOnGlobe}
+                onAddStop={(slug) => addStopToActiveScenario(slug)}
+                onToggleShortlist={toggleShortlist}
+                onOpenDossier={openDossierPanel}
               />
 
-              {/* 5 Toggleable Non-Restrictive Curiosity Overlays */}
-              <div className="mt-4 space-y-2">
-                <div className="font-mono text-[11px] uppercase tracking-wider text-slate-400">
-                  Discovery Lenses (Non-Restrictive)
+              {/* Toggleable Non-Restrictive Discovery Lenses + Illuminated Locations */}
+              <div className="mt-4 space-y-3">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div className="font-mono text-[11px] uppercase tracking-wider text-slate-400">
+                    Discovery Lenses (Non-Restrictive)
+                  </div>
+                  {activeLenses.length > 0 && (
+                    <Button
+                      type="button"
+                      size="sm"
+                      variant="ghost"
+                      onClick={clearLenses}
+                      className="font-mono text-xs text-slate-300"
+                    >
+                      <X className="h-3.5 w-3.5" />
+                      Clear ({activeLenses.length})
+                    </Button>
+                  )}
                 </div>
+
                 <div className="flex flex-wrap gap-2">
                   {OVERLAY_OPTIONS.map((opt) => {
-                    const active = activeOverlay === opt.id;
+                    const active = activeLenses.includes(opt.id);
                     return (
                       <Button
                         key={opt.id}
                         type="button"
                         size="sm"
                         variant={active ? "default" : "outline"}
-                        onClick={() =>
-                          setActiveOverlay(active ? "none" : opt.id)
-                        }
+                        aria-pressed={active}
+                        onClick={() => toggleLens(opt.id)}
                       >
                         {opt.icon}
                         <span>{opt.label}</span>
@@ -234,6 +309,166 @@ export function AtlasShell() {
                     );
                   })}
                 </div>
+
+                {/* Illuminated Locations List */}
+                {activeLenses.length > 0 && (
+                  <div
+                    aria-label="Illuminated Locations Panel"
+                    className="space-y-2.5 rounded-xl border border-[#C9A96E]/30 bg-[#0A0E14] p-3"
+                  >
+                    <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-2">
+                      <div className="flex items-center gap-2">
+                        <span className="font-mono text-xs font-semibold text-[#E3C78F]">
+                          Illuminated Locations ({illuminatedLocations.length})
+                        </span>
+                      </div>
+
+                      <div className="flex flex-wrap items-center gap-1">
+                        <span className="mr-1 font-mono text-[10px] uppercase text-slate-400">
+                          Sort:
+                        </span>
+                        {SORT_OPTIONS.map((s) => (
+                          <Button
+                            key={s.id}
+                            type="button"
+                            size="sm"
+                            variant={lensSortBy === s.id ? "default" : "ghost"}
+                            aria-label={`Sort illuminated locations by ${s.label}`}
+                            onClick={() => setLensSortBy(s.id)}
+                            className="px-2.5 font-mono text-xs"
+                          >
+                            {s.label}
+                          </Button>
+                        ))}
+                      </div>
+                    </div>
+
+                    {illuminatedLocations.length === 0 ? (
+                      <div className="rounded-lg border border-dashed border-white/10 p-4 text-center font-mono text-xs text-slate-400">
+                        0 destinations satisfy all active lenses in{" "}
+                        {MONTH_NAMES[selectedMonth - 1]}. Toggle off one lens or
+                        adjust Target Spend.
+                      </div>
+                    ) : (
+                      <div className="atlas-scrollbar max-h-[320px] space-y-2 overflow-y-auto pr-1">
+                        {illuminatedLocations.map((item) => {
+                          const isSelected =
+                            item.country.slug === activeCountry.slug;
+                          const isSaved = shortlistSlugs.includes(
+                            item.country.slug
+                          );
+
+                          return (
+                            <div
+                              key={item.country.slug}
+                              draggable
+                              onDragStart={(e) => {
+                                e.dataTransfer.setData(
+                                  "application/x-meridian-country",
+                                  item.country.slug
+                                );
+                                e.dataTransfer.effectAllowed = "copy";
+                              }}
+                              className={`flex flex-col gap-2 rounded-lg border p-2.5 transition-colors sm:flex-row sm:items-center sm:justify-between ${
+                                isSelected
+                                  ? "border-[#C9A96E] bg-[#121822]"
+                                  : "border-white/10 bg-[#121822]/70 hover:border-white/25"
+                              }`}
+                            >
+                              <button
+                                type="button"
+                                aria-label={`Center globe on ${item.country.name} (${item.country.isoCode})`}
+                                onClick={() =>
+                                  focusCountryOnGlobe(item.country.slug)
+                                }
+                                className="min-h-[44px] flex-1 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A96E]"
+                              >
+                                <div className="flex flex-wrap items-center gap-1.5">
+                                  <span className="text-sm">{item.flag}</span>
+                                  <span className="font-serif text-base text-slate-50">
+                                    {item.country.name}
+                                  </span>
+                                  <Badge
+                                    variant="champagne"
+                                    className="font-mono text-[10px]"
+                                  >
+                                    {item.country.isoCode} ·{" "}
+                                    {item.country.region.toUpperCase()}
+                                  </Badge>
+                                </div>
+
+                                <div className="mt-0.5 truncate text-xs text-slate-400">
+                                  {item.primaryCity}
+                                </div>
+
+                                <div className="mt-1.5 space-y-1">
+                                  {item.matchedSignals.map((sig) => (
+                                    <div
+                                      key={sig.lens}
+                                      className="text-xs leading-snug text-slate-300"
+                                    >
+                                      <span className="font-mono text-[10px] uppercase text-[#E3C78F]">
+                                        {sig.label}:{" "}
+                                      </span>
+                                      <span>{sig.text}</span>
+                                    </div>
+                                  ))}
+                                </div>
+
+                                <div className="mt-2 flex flex-wrap gap-1.5 font-mono text-[11px]">
+                                  <Badge variant="emerald">
+                                    {formatUsd(item.monthlySpendUsd)}/mo
+                                  </Badge>
+                                  <Badge variant="default">
+                                    {MONTH_NAMES[selectedMonth - 1]}:{" "}
+                                    {item.climateHighF}°/{item.climateLowF}°F ·{" "}
+                                    {item.rainfallDays}d rain
+                                  </Badge>
+                                </div>
+                              </button>
+
+                              <div className="flex shrink-0 items-center gap-1.5 self-end sm:self-center">
+                                <Button
+                                  type="button"
+                                  size="icon"
+                                  variant={isSaved ? "default" : "outline"}
+                                  aria-label={`Shortlist ${item.country.name}`}
+                                  onClick={() =>
+                                    toggleShortlist(item.country.slug)
+                                  }
+                                >
+                                  <Star className="h-4 w-4" />
+                                </Button>
+                                <Button
+                                  type="button"
+                                  size="icon"
+                                  variant="outline"
+                                  aria-label={`Open dossier for ${item.country.name}`}
+                                  onClick={() =>
+                                    openDossierPanel(item.country.slug)
+                                  }
+                                >
+                                  <Eye className="h-4 w-4" />
+                                </Button>
+                                <Button
+                                  type="button"
+                                  size="sm"
+                                  aria-label={`Add ${item.country.name} to scenario`}
+                                  onClick={() =>
+                                    addStopToActiveScenario(item.country.slug)
+                                  }
+                                >
+                                  <Plus className="h-4 w-4" />
+                                  Add
+                                </Button>
+                              </div>
+                            </div>
+                          );
+                        })}
+                      </div>
+                    )}
+                  </div>
+                )}
               </div>
 
               {/* Direct Country Quick-Jump Grid */}
@@ -266,10 +501,10 @@ export function AtlasShell() {
               country={activeCountry}
               selectedMonth={selectedMonth}
               targetSpendUsd={financialSettings.targetMonthlySpendUsd}
+              isShortlisted={shortlistSlugs.includes(activeCountry.slug)}
               onSelectMonth={setSelectedMonth}
-              onAddStop={(slug) =>
-                addStopToActiveScenario(slug, selectedMonth)
-              }
+              onAddStop={(slug) => addStopToActiveScenario(slug)}
+              onToggleShortlist={toggleShortlist}
             />
           </div>
         </div>

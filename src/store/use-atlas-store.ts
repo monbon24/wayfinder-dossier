@@ -2,7 +2,13 @@ import { create } from "zustand";
 import { persist, createJSONStorage } from "zustand/middleware";
 import { COUNTRY_BY_SLUG } from "@/data/countries";
 import { STARTER_SCENARIOS } from "@/data/presets";
-import { DEFAULT_FINANCIAL_SETTINGS } from "@/lib/telemetry";
+import type { DiscoveryLens } from "@/lib/discovery";
+import {
+  DEFAULT_FINANCIAL_SETTINGS,
+  cascadeScenarioStops,
+  estimateRepositioningFlightUsd,
+  stepDurationValue,
+} from "@/lib/telemetry";
 import {
   ExportPayloadSchema,
   type FinancialSettings,
@@ -10,25 +16,27 @@ import {
   type TravelScenario,
 } from "@/schemas/atlas";
 
-export type GlobeOverlay =
-  | "none"
-  | "mastery"
-  | "spas"
-  | "food"
-  | "climate"
-  | "cost";
+export type GlobeOverlay = "none" | DiscoveryLens;
 
 interface AtlasState {
   selectedCountrySlug: string;
   selectedMonth: number;
   activeOverlay: GlobeOverlay;
+  activeLenses: DiscoveryLens[];
+  globeFocusTick: number;
+  shortlistSlugs: string[];
   financialSettings: FinancialSettings;
   scenarios: TravelScenario[];
   activeScenarioId: string;
 
   setSelectedCountry: (slug: string) => void;
+  focusCountryOnGlobe: (slug: string) => void;
   setSelectedMonth: (month: number) => void;
   setActiveOverlay: (overlay: GlobeOverlay) => void;
+  toggleLens: (lens: DiscoveryLens) => void;
+  clearLenses: () => void;
+  toggleShortlist: (countrySlug: string) => void;
+  clearShortlist: () => void;
   updateFinancialSettings: (settings: FinancialSettings) => void;
 
   setActiveScenario: (scenarioId: string) => void;
@@ -37,7 +45,18 @@ interface AtlasState {
   renameScenario: (scenarioId: string, name: string) => void;
   deleteScenario: (scenarioId: string) => void;
 
+  setActiveScenarioStart: (month: number, year: number) => void;
   addStopToActiveScenario: (countrySlug: string, month?: number) => void;
+  insertStopInActiveScenario: (
+    countrySlug: string,
+    insertIndex?: number,
+    startMonthOverride?: number
+  ) => void;
+  stepStopDuration: (
+    stopId: string,
+    delta: number,
+    unit: "weeks" | "months"
+  ) => void;
   updateStopInActiveScenario: (
     stopId: string,
     patch: Partial<ScenarioStop>
@@ -69,13 +88,28 @@ export const useAtlasStore = create<AtlasState>()(
       selectedCountrySlug: "portugal",
       selectedMonth: 3,
       activeOverlay: "none",
+      activeLenses: [],
+      globeFocusTick: 0,
+      shortlistSlugs: [],
       financialSettings: { ...DEFAULT_FINANCIAL_SETTINGS },
       scenarios: cloneStarterScenarios(),
       activeScenarioId: STARTER_SCENARIOS[0].id,
 
       setSelectedCountry: (slug) => {
         if (COUNTRY_BY_SLUG[slug]) {
-          set({ selectedCountrySlug: slug });
+          set((state) => ({
+            selectedCountrySlug: slug,
+            globeFocusTick: state.globeFocusTick + 1,
+          }));
+        }
+      },
+
+      focusCountryOnGlobe: (slug) => {
+        if (COUNTRY_BY_SLUG[slug]) {
+          set((state) => ({
+            selectedCountrySlug: slug,
+            globeFocusTick: state.globeFocusTick + 1,
+          }));
         }
       },
 
@@ -84,7 +118,39 @@ export const useAtlasStore = create<AtlasState>()(
         set({ selectedMonth: clamped });
       },
 
-      setActiveOverlay: (overlay) => set({ activeOverlay: overlay }),
+      setActiveOverlay: (overlay) =>
+        set({
+          activeOverlay: overlay,
+          activeLenses: overlay === "none" ? [] : [overlay],
+        }),
+
+      toggleLens: (lens) =>
+        set((state) => {
+          const exists = state.activeLenses.includes(lens);
+          const next = exists
+            ? state.activeLenses.filter((l) => l !== lens)
+            : [...state.activeLenses, lens];
+          return {
+            activeLenses: next,
+            activeOverlay: next.length > 0 ? next[next.length - 1] : "none",
+          };
+        }),
+
+      clearLenses: () => set({ activeLenses: [], activeOverlay: "none" }),
+
+      toggleShortlist: (countrySlug) => {
+        if (!COUNTRY_BY_SLUG[countrySlug]) return;
+        set((state) => {
+          const exists = state.shortlistSlugs.includes(countrySlug);
+          return {
+            shortlistSlugs: exists
+              ? state.shortlistSlugs.filter((s) => s !== countrySlug)
+              : [...state.shortlistSlugs, countrySlug],
+          };
+        });
+      },
+
+      clearShortlist: () => set({ shortlistSlugs: [] }),
 
       updateFinancialSettings: (settings) =>
         set({
@@ -163,7 +229,34 @@ export const useAtlasStore = create<AtlasState>()(
         });
       },
 
+      setActiveScenarioStart: (month, year) => {
+        const clampedMonth = Math.min(12, Math.max(1, Math.round(month)));
+        const clampedYear = Math.min(2045, Math.max(2026, Math.round(year)));
+        set((state) => ({
+          scenarios: state.scenarios.map((s) =>
+            s.id === state.activeScenarioId
+              ? {
+                  ...s,
+                  stops: cascadeScenarioStops(s.stops, {
+                    month: clampedMonth,
+                    year: clampedYear,
+                  }),
+                  updatedAt: new Date().toISOString(),
+                }
+              : s
+          ),
+        }));
+      },
+
       addStopToActiveScenario: (countrySlug, month) => {
+        get().insertStopInActiveScenario(countrySlug, undefined, month);
+      },
+
+      insertStopInActiveScenario: (
+        countrySlug,
+        insertIndex,
+        startMonthOverride
+      ) => {
         const country = COUNTRY_BY_SLUG[countrySlug];
         if (!country) return;
         set((state) => {
@@ -171,41 +264,83 @@ export const useAtlasStore = create<AtlasState>()(
             (s) => s.id === state.activeScenarioId
           );
           if (!active) return state;
-          const lastStop = active.stops[active.stops.length - 1];
-          const nextMonth =
-            month ??
-            (lastStop
-              ? ((lastStop.arrivalMonth +
-                  Math.max(
-                    1,
-                    Math.round(
-                      lastStop.durationUnit === "months"
-                        ? lastStop.durationValue
-                        : 1
-                    )
-                  ) -
-                  1) %
-                  12) +
-                1
-              : state.selectedMonth);
+
+          const clampedIdx =
+            insertIndex === undefined
+              ? active.stops.length
+              : Math.max(0, Math.min(insertIndex, active.stops.length));
+
+          const anchor =
+            active.stops.length > 0
+              ? {
+                  month: active.stops[0].arrivalMonth,
+                  year: active.stops[0].arrivalYear,
+                }
+              : {
+                  month: startMonthOverride ?? state.selectedMonth,
+                  year: 2030,
+                };
+
+          const prevStop = clampedIdx > 0 ? active.stops[clampedIdx - 1] : null;
+          const estimatedFlight = estimateRepositioningFlightUsd(
+            prevStop?.countrySlug ?? null,
+            countrySlug,
+            COUNTRY_BY_SLUG
+          );
 
           const newStop: ScenarioStop = {
             id: makeId("stop"),
             countrySlug,
             microLocationId: country.microLocations[0]?.id,
-            arrivalMonth: nextMonth,
-            arrivalYear: lastStop ? lastStop.arrivalYear : 2030,
+            arrivalMonth: anchor.month,
+            arrivalYear: anchor.year,
             durationUnit: "months",
             durationValue: 1,
-            repositioningFlightUsd: active.stops.length === 0 ? 2200 : 500,
+            repositioningFlightUsd: estimatedFlight,
           };
+
+          const nextRaw = [...active.stops];
+          nextRaw.splice(clampedIdx, 0, newStop);
+          const cascaded = cascadeScenarioStops(nextRaw, anchor);
 
           return {
             scenarios: state.scenarios.map((s) =>
               s.id === active.id
                 ? {
                     ...s,
-                    stops: [...s.stops, newStop],
+                    stops: cascaded,
+                    updatedAt: new Date().toISOString(),
+                  }
+                : s
+            ),
+          };
+        });
+      },
+
+      stepStopDuration: (stopId, delta, unit) => {
+        set((state) => {
+          const active = state.scenarios.find(
+            (s) => s.id === state.activeScenarioId
+          );
+          if (!active || active.stops.length === 0) return state;
+
+          const updated = active.stops.map((st) => {
+            if (st.id !== stopId) return st;
+            const stepped = stepDurationValue(st, delta, unit);
+            return { ...st, ...stepped };
+          });
+          const anchor = {
+            month: updated[0].arrivalMonth,
+            year: updated[0].arrivalYear,
+          };
+          const cascaded = cascadeScenarioStops(updated, anchor);
+
+          return {
+            scenarios: state.scenarios.map((s) =>
+              s.id === active.id
+                ? {
+                    ...s,
+                    stops: cascaded,
                     updatedAt: new Date().toISOString(),
                   }
                 : s
@@ -215,33 +350,88 @@ export const useAtlasStore = create<AtlasState>()(
       },
 
       updateStopInActiveScenario: (stopId, patch) => {
-        set((state) => ({
-          scenarios: state.scenarios.map((s) =>
-            s.id === state.activeScenarioId
-              ? {
-                  ...s,
-                  stops: s.stops.map((st) =>
-                    st.id === stopId ? { ...st, ...patch } : st
-                  ),
-                  updatedAt: new Date().toISOString(),
-                }
-              : s
-          ),
-        }));
+        set((state) => {
+          const active = state.scenarios.find(
+            (s) => s.id === state.activeScenarioId
+          );
+          if (!active) return state;
+
+          const stopIdx = active.stops.findIndex((st) => st.id === stopId);
+          if (stopIdx === -1) return state;
+
+          const rawUpdated = active.stops.map((st) =>
+            st.id === stopId ? { ...st, ...patch } : st
+          );
+
+          const affectsTiming =
+            patch.arrivalMonth !== undefined ||
+            patch.arrivalYear !== undefined ||
+            patch.durationValue !== undefined ||
+            patch.durationUnit !== undefined;
+
+          let finalStops = rawUpdated;
+          if (affectsTiming && rawUpdated.length > 0) {
+            if (
+              stopIdx > 0 &&
+              (patch.arrivalMonth !== undefined ||
+                patch.arrivalYear !== undefined)
+            ) {
+              const tail = cascadeScenarioStops(rawUpdated.slice(stopIdx), {
+                month: rawUpdated[stopIdx].arrivalMonth,
+                year: rawUpdated[stopIdx].arrivalYear,
+              });
+              finalStops = [...rawUpdated.slice(0, stopIdx), ...tail];
+            } else {
+              finalStops = cascadeScenarioStops(rawUpdated, {
+                month: rawUpdated[0].arrivalMonth,
+                year: rawUpdated[0].arrivalYear,
+              });
+            }
+          }
+
+          return {
+            scenarios: state.scenarios.map((s) =>
+              s.id === active.id
+                ? {
+                    ...s,
+                    stops: finalStops,
+                    updatedAt: new Date().toISOString(),
+                  }
+                : s
+            ),
+          };
+        });
       },
 
       removeStopFromActiveScenario: (stopId) => {
-        set((state) => ({
-          scenarios: state.scenarios.map((s) =>
-            s.id === state.activeScenarioId
+        set((state) => {
+          const active = state.scenarios.find(
+            (s) => s.id === state.activeScenarioId
+          );
+          if (!active) return state;
+
+          const anchor =
+            active.stops.length > 0
               ? {
-                  ...s,
-                  stops: s.stops.filter((st) => st.id !== stopId),
-                  updatedAt: new Date().toISOString(),
+                  month: active.stops[0].arrivalMonth,
+                  year: active.stops[0].arrivalYear,
                 }
-              : s
-          ),
-        }));
+              : undefined;
+          const remaining = active.stops.filter((st) => st.id !== stopId);
+          const cascaded = cascadeScenarioStops(remaining, anchor);
+
+          return {
+            scenarios: state.scenarios.map((s) =>
+              s.id === active.id
+                ? {
+                    ...s,
+                    stops: cascaded,
+                    updatedAt: new Date().toISOString(),
+                  }
+                : s
+            ),
+          };
+        });
       },
 
       reorderActiveStops: (fromIndex, toIndex) => {
@@ -259,13 +449,19 @@ export const useAtlasStore = create<AtlasState>()(
           ) {
             return state;
           }
+          const anchor = {
+            month: active.stops[0].arrivalMonth,
+            year: active.stops[0].arrivalYear,
+          };
           const updated = [...active.stops];
           const [moved] = updated.splice(fromIndex, 1);
           updated.splice(toIndex, 0, moved);
+          const cascaded = cascadeScenarioStops(updated, anchor);
+
           return {
             scenarios: state.scenarios.map((s) =>
               s.id === active.id
-                ? { ...s, stops: updated, updatedAt: new Date().toISOString() }
+                ? { ...s, stops: cascaded, updatedAt: new Date().toISOString() }
                 : s
             ),
           };
@@ -280,6 +476,7 @@ export const useAtlasStore = create<AtlasState>()(
             exportedAt: new Date().toISOString(),
             financialSettings: state.financialSettings,
             scenarios: state.scenarios,
+            shortlistSlugs: state.shortlistSlugs,
           },
           null,
           2
@@ -300,6 +497,7 @@ export const useAtlasStore = create<AtlasState>()(
             financialSettings: validated.data.financialSettings,
             scenarios: validated.data.scenarios,
             activeScenarioId: validated.data.scenarios[0].id,
+            shortlistSlugs: validated.data.shortlistSlugs ?? [],
           });
           return { ok: true };
         } catch {
@@ -312,6 +510,9 @@ export const useAtlasStore = create<AtlasState>()(
           selectedCountrySlug: "portugal",
           selectedMonth: 3,
           activeOverlay: "none",
+          activeLenses: [],
+          globeFocusTick: 0,
+          shortlistSlugs: [],
           financialSettings: { ...DEFAULT_FINANCIAL_SETTINGS },
           scenarios: cloneStarterScenarios(),
           activeScenarioId: STARTER_SCENARIOS[0].id,

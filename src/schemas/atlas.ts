@@ -197,6 +197,7 @@ export const ExportPayloadSchema = z.object({
   exportedAt: z.string(),
   financialSettings: FinancialSettingsSchema,
   scenarios: z.array(TravelScenarioSchema).min(1),
+  shortlistSlugs: z.array(z.string()).optional(),
 });
 
 export type VerifiedPhoto = z.infer<typeof VerifiedPhotoSchema>;
