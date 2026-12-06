@@ -1,0 +1,730 @@
+{
+  "portugal-porto": {
+    "mediaKey": "portugal-porto",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Puente_Don_Luis_I%2C_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_13.JPG/330px-Puente_Don_Luis_I%2C_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_13.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Porto riverfront and Dom Luís I Bridge",
+    "attribution": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Porto"
+  },
+  "portugal-lisbon": {
+    "mediaKey": "portugal-lisbon",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Lisbon_%2836831596786%29_%28cropped%29.jpg/330px-Lisbon_%2836831596786%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Lisbon historic district and Tagus overlook",
+    "attribution": "Deensel",
+    "license": "CC BY 2.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Lisbon"
+  },
+  "portugal-stay": {
+    "mediaKey": "portugal-stay",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Dornas_no_porto_de_Agui%C3%B1o._Ribeira._Galiza_R31.jpg/960px-Dornas_no_porto_de_Agui%C3%B1o._Ribeira._Galiza_R31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "Ribeira residential facades, Porto",
+    "attribution": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Dornas_no_porto_de_Agui%C3%B1o._Ribeira._Galiza_R31.jpg"
+  },
+  "portugal-food": {
+    "mediaKey": "portugal-food",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Pasteis_de_Belem.jpg/330px-Pasteis_de_Belem.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Pastel de nata custard tart",
+    "attribution": "Mon Œil",
+    "license": "CC BY 2.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Pastel_de_nata"
+  },
+  "portugal-spa": {
+    "mediaKey": "portugal-spa",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Monchique_-_19.09.2019.jpg/330px-Monchique_-_19.09.2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Monchique thermal mountain valley",
+    "attribution": "Bextrel",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Monchique"
+  },
+  "spain-barcelona": {
+    "mediaKey": "spain-barcelona",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Evening_light_over_Barcelona.jpg/330px-Evening_light_over_Barcelona.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Barcelona urban grid and Mediterranean coast",
+    "attribution": "M McBey",
+    "license": "CC BY 2.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Barcelona"
+  },
+  "spain-girona": {
+    "mediaKey": "spain-girona",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Girona_des_de_l_aire_edited.jpg/330px-Girona_des_de_l_aire_edited.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Girona Onyar riverfront facades",
+    "attribution": "Patronat de Turisme Costa Brava Pirineu de Girona",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Girona"
+  },
+  "spain-stay": {
+    "mediaKey": "spain-stay",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Eixample_aire_cropped.jpg/330px-Eixample_aire_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Eixample modernist apartment blocks",
+    "attribution": "Alhzeiia",
+    "license": "CC BY-SA 2.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Eixample"
+  },
+  "spain-food": {
+    "mediaKey": "spain-food",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Barcelona_-_Mercat_de_Sant_Josep_%28la_Boqueria%29_-_Entrance.jpg/330px-Barcelona_-_Mercat_de_Sant_Josep_%28la_Boqueria%29_-_Entrance.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Mercat de la Boqueria food hall, Barcelona",
+    "attribution": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/La_Boqueria"
+  },
+  "spain-excursion": {
+    "mediaKey": "spain-excursion",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/SF_maig_2_cropped.jpg/330px-SF_maig_2_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Basílica de la Sagrada Família, Barcelona",
+    "attribution": "Canaan",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
+  },
+  "italy-venice": {
+    "mediaKey": "italy-venice",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Venezia_aerial_view.jpg/330px-Venezia_aerial_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Venice Grand Canal architectural corridor",
+    "attribution": "kallerna",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Venice"
+  },
+  "italy-rome": {
+    "mediaKey": "italy-rome",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/330px-Colosseo_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Rome historic center and Colosseum",
+    "attribution": "FeaturedPics",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Rome"
+  },
+  "italy-sicily": {
+    "mediaKey": "italy-sicily",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Sicilia_Palermo5_tango7174.jpg/330px-Sicilia_Palermo5_tango7174.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Palermo historic quarter, Sicily",
+    "attribution": "Tango7174",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Palermo"
+  },
+  "italy-stay": {
+    "mediaKey": "italy-stay",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Santa_Maria_in_Trastevere_fountain.jpg/330px-Santa_Maria_in_Trastevere_fountain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Trastevere residential quarter, Rome",
+    "attribution": "Jensens",
+    "license": "Public domain",
+    "sourcePage": "https://en.wikipedia.org/wiki/Trastevere"
+  },
+  "italy-food": {
+    "mediaKey": "italy-food",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Arancini_002.jpg/330px-Arancini_002.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Sicilian saffron arancini",
+    "attribution": "No machine-readable author provided. Gmelfi assumed (based on copyright claims).",
+    "license": "Public domain",
+    "sourcePage": "https://en.wikipedia.org/wiki/Arancini"
+  },
+  "france-paris": {
+    "mediaKey": "france-paris",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/330px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Paris Seine corridor and Eiffel Tower",
+    "attribution": "Yann Caradec from Paris, France",
+    "license": "CC BY-SA 2.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Paris"
+  },
+  "france-luberon": {
+    "mediaKey": "france-luberon",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/1_gordes_pano_2016.jpg/330px-1_gordes_pano_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Gordes stone hillside village, Luberon",
+    "attribution": "Chensiyuan",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Gordes"
+  },
+  "france-stay": {
+    "mediaKey": "france-stay",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Paris_Hotel_de_Sens_dsc04028.jpg/330px-Paris_Hotel_de_Sens_dsc04028.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Le Marais residential square, Paris",
+    "attribution": "Wikimedia Commons contributor",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/The_Marais"
+  },
+  "france-food": {
+    "mediaKey": "france-food",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Croissant-Petr_Kratochvil.jpg/330px-Croissant-Petr_Kratochvil.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Artisanal laminated French croissants",
+    "attribution": "Petr Kratochvil",
+    "license": "CC0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Croissant"
+  },
+  "france-gala": {
+    "mediaKey": "france-gala",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Versailles_Palace_%28FRA%29_%E2%80%93_Equestrian_Olympic_Venue.jpg/330px-Versailles_Palace_%28FRA%29_%E2%80%93_Equestrian_Olympic_Venue.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Château de Versailles, Île-de-France",
+    "attribution": "ToucanWings",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Palace_of_Versailles"
+  },
+  "uk-london": {
+    "mediaKey": "uk-london",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/London_Skyline_%28125508655%29.jpeg/330px-London_Skyline_%28125508655%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "London Thames corridor and skyline",
+    "attribution": "Ilya Grigorik",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/London"
+  },
+  "uk-edinburgh": {
+    "mediaKey": "uk-edinburgh",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Skyline_of_Edinburgh.jpg/330px-Skyline_of_Edinburgh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Edinburgh Old Town ridge, Scotland",
+    "attribution": "Andrew Colin",
+    "license": "CC BY 2.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Edinburgh"
+  },
+  "uk-stay": {
+    "mediaKey": "uk-stay",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Former_Metropolitan_Borough_of_St_Marylebone_HQ.jpg/330px-Former_Metropolitan_Borough_of_St_Marylebone_HQ.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Marylebone residential district, London",
+    "attribution": "oyxman",
+    "license": "CC BY 2.5",
+    "sourcePage": "https://en.wikipedia.org/wiki/Marylebone"
+  },
+  "uk-food": {
+    "mediaKey": "uk-food",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/London_2018_March_IMG_0663.jpg/330px-London_2018_March_IMG_0663.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Borough Market culinary hall, London",
+    "attribution": "Øyvind Holmstad",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Borough_Market"
+  },
+  "uk-excursion": {
+    "mediaKey": "uk-excursion",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Edinburgh_Castle_from_Esplanade_20211019.jpg/330px-Edinburgh_Castle_from_Esplanade_20211019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Edinburgh Castle atop Castle Rock",
+    "attribution": "Daniel Kraft",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Edinburgh_Castle"
+  },
+  "greece-athens": {
+    "mediaKey": "greece-athens",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Athens_Acropolis_at_Daybreak.jpg/330px-Athens_Acropolis_at_Daybreak.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Athens Acropolis and urban basin",
+    "attribution": "Andrew Parlette",
+    "license": "CC BY 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Athens"
+  },
+  "greece-nafplio": {
+    "mediaKey": "greece-nafplio",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/%CE%94%CE%B7%CE%BC%CE%B1%CF%81%CF%87%CE%B5%CE%AF%CE%BF_%CE%9D%CE%B1%CF%85%CF%80%CE%BB%CE%AF%CE%BF%CF%85%2C_Nafplio_Town_Hall.jpg/330px-%CE%94%CE%B7%CE%BC%CE%B1%CF%81%CF%87%CE%B5%CE%AF%CE%BF_%CE%9D%CE%B1%CF%85%CF%80%CE%BB%CE%AF%CE%BF%CF%85%2C_Nafplio_Town_Hall.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Nafplio harbor and Palamidi ridge",
+    "attribution": "Apaleutos25",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Nafplio"
+  },
+  "greece-stay": {
+    "mediaKey": "greece-stay",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Carrer_del_barri_de_Plaka%2C_Atenes.JPG/330px-Carrer_del_barri_de_Plaka%2C_Atenes.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Plaka neoclassical neighborhood, Athens",
+    "attribution": "Joanbanjo",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Plaka"
+  },
+  "greece-food": {
+    "mediaKey": "greece-food",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/MussakasMeMelitsanesKePatates01.JPG/330px-MussakasMeMelitsanesKePatates01.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Baked Greek moussaka",
+    "attribution": "Robert Kindermann aka RobertK",
+    "license": "CC BY-SA 2.5",
+    "sourcePage": "https://en.wikipedia.org/wiki/Moussaka"
+  },
+  "greece-spa": {
+    "mediaKey": "greece-spa",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Vouliagmenis_lake.JPG/330px-Vouliagmenis_lake.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Lake Vouliagmeni thermal mineral lagoon",
+    "attribution": "C messier",
+    "license": "CC0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Lake_Vouliagmeni"
+  },
+  "albania-tirana": {
+    "mediaKey": "albania-tirana",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Skanderbeg_square_tirana_2016.jpg/330px-Skanderbeg_square_tirana_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Tirana central boulevard and Skanderbeg Square",
+    "attribution": "Photo: Chris Walts",
+    "license": "CC BY-SA 2.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Tirana"
+  },
+  "albania-sarande": {
+    "mediaKey": "albania-sarande",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/CIty_of_Saranda_Albania_2016.jpg/330px-CIty_of_Saranda_Albania_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Sarandë Ionian waterfront, Albanian Riviera",
+    "attribution": "Photo: Gary Bembridge",
+    "license": "CC BY 2.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Sarand%C3%AB"
+  },
+  "albania-stay": {
+    "mediaKey": "albania-stay",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Former_Enver_Hoxha_House.jpg/330px-Former_Enver_Hoxha_House.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Blloku residential district, Tirana",
+    "attribution": "Kleidieski",
+    "license": "CC0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Ish-Blloku"
+  },
+  "albania-food": {
+    "mediaKey": "albania-food",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Burek_trokut_1.png/330px-Burek_trokut_1.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Traditional baked layered byrek",
+    "attribution": "Wikimedia Commons contributor",
+    "license": "CC BY-SA 2.5",
+    "sourcePage": "https://en.wikipedia.org/wiki/B%C3%B6rek"
+  },
+  "albania-excursion": {
+    "mediaKey": "albania-excursion",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Amphitheatre_of_Butrint_2009.jpg/330px-Amphitheatre_of_Butrint_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Butrint UNESCO archaeological site",
+    "attribution": "Geoff Wong",
+    "license": "CC BY 2.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Butrint"
+  },
+  "slovenia-ljubljana": {
+    "mediaKey": "slovenia-ljubljana",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Ljubljana_Old_Town%2C_Slovenia_%28Old_Camera%29_%2833286165680%29.jpg/330px-Ljubljana_Old_Town%2C_Slovenia_%28Old_Camera%29_%2833286165680%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Ljubljana Ljubljanica riverfront and castle hill",
+    "attribution": "Andrew Milligan Sumo",
+    "license": "CC BY 2.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Ljubljana"
+  },
+  "slovenia-bled": {
+    "mediaKey": "slovenia-bled",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Lake_Bled_from_the_Mountain.jpg/330px-Lake_Bled_from_the_Mountain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Lake Bled and Julian Alps",
+    "attribution": "Canadianhockey91",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Lake_Bled"
+  },
+  "slovenia-piran": {
+    "mediaKey": "slovenia-piran",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Piran%2C_Slovenia%2C_Viewpoint.jpg/330px-Piran%2C_Slovenia%2C_Viewpoint.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Piran Venetian peninsula, Adriatic",
+    "attribution": "Etienne O. Dallaire",
+    "license": "CC BY 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Piran"
+  },
+  "slovenia-food": {
+    "mediaKey": "slovenia-food",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Carniolian_sausage_-_Kranjska_klobasa_-_Klobasarna_Ljubljana.jpg/330px-Carniolian_sausage_-_Kranjska_klobasa_-_Klobasarna_Ljubljana.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Carniolan sausage (Kranjska klobasa)",
+    "attribution": "ModriDirkac",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Carniolan_sausage"
+  },
+  "slovenia-spa": {
+    "mediaKey": "slovenia-spa",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Roga%C5%A1ka_Slatina_Park.jpg/330px-Roga%C5%A1ka_Slatina_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Rogaška Slatina mineral spa pavilion",
+    "attribution": "Nxr-at",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Roga%C5%A1ka_Slatina"
+  },
+  "mexico-cdmx": {
+    "mediaKey": "mexico-cdmx",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Sobrevuelos_CDMX_HJ2A4913_%2825514321687%29_%28cropped%29.jpg/330px-Sobrevuelos_CDMX_HJ2A4913_%2825514321687%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Mexico City central corridor",
+    "attribution": "Gobierno CDMX",
+    "license": "CC0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Mexico_City"
+  },
+  "mexico-pv": {
+    "mediaKey": "mexico-pv",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Collage_Puerto_Vallarta.jpg/330px-Collage_Puerto_Vallarta.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Puerto Vallarta Banderas Bay shoreline",
+    "attribution": "Microstar",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Puerto_Vallarta"
+  },
+  "mexico-stay": {
+    "mediaKey": "mexico-stay",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Plaza_R%C3%ADo_de_Janeiro_Colonia_Roma.JPG/330px-Plaza_R%C3%ADo_de_Janeiro_Colonia_Roma.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Roma Norte tree-lined street, Mexico City",
+    "attribution": "Jake Galán",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Colonia_Roma"
+  },
+  "mexico-food": {
+    "mediaKey": "mexico-food",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/ChickRedMole.JPG/330px-ChickRedMole.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Traditional Mexican mole dish",
+    "attribution": "AlejandroLinaresGarcia",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Mole_(sauce)"
+  },
+  "mexico-excursion": {
+    "mediaKey": "mexico-excursion",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Trajinera_en_canal_Nativitas.jpg/330px-Trajinera_en_canal_Nativitas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Xochimilco chinampa canals",
+    "attribution": "ProtoplasmaKid",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Xochimilco"
+  },
+  "argentina-ba": {
+    "mediaKey": "argentina-ba",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Puerto_Madero%2C_Buenos_Aires_%2840689219792%29_%28cropped%29.jpg/330px-Puerto_Madero%2C_Buenos_Aires_%2840689219792%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Buenos Aires central avenue",
+    "attribution": "Deensel",
+    "license": "CC BY 2.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Buenos_Aires"
+  },
+  "argentina-mendoza": {
+    "mediaKey": "argentina-mendoza",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Aerial_view_of_Mendoza.png/330px-Aerial_view_of_Mendoza.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Mendoza Andean foothills and vineyards",
+    "attribution": "CavernSaga",
+    "license": "CC BY 3.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Mendoza%2C_Argentina"
+  },
+  "argentina-stay": {
+    "mediaKey": "argentina-stay",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Palermo_montage.jpg/330px-Palermo_montage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Palermo neighborhood streetscape, Buenos Aires",
+    "attribution": "Bleff",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Palermo%2C_Buenos_Aires"
+  },
+  "argentina-food": {
+    "mediaKey": "argentina-food",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Asado_2005.jpg/330px-Asado_2005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Argentine wood-fired parrilla asado",
+    "attribution": "Wikimedia Commons contributor",
+    "license": "Attribution",
+    "sourcePage": "https://en.wikipedia.org/wiki/Asado"
+  },
+  "argentina-excursion": {
+    "mediaKey": "argentina-excursion",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Fachada_del_Teatro_Col%C3%B3n_en_Buenos_Aires%2C_Argentina.jpg/330px-Fachada_del_Teatro_Col%C3%B3n_en_Buenos_Aires%2C_Argentina.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Teatro Colón opera house, Buenos Aires",
+    "attribution": "EEJCC",
+    "license": "CC0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Teatro_Col%C3%B3n"
+  },
+  "japan-tokyo": {
+    "mediaKey": "japan-tokyo",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Skyscrapers_of_Shinjuku_2009_January.jpg/330px-Skyscrapers_of_Shinjuku_2009_January.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Tokyo metropolitan skyline",
+    "attribution": "Morio",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Tokyo"
+  },
+  "japan-kyoto": {
+    "mediaKey": "japan-kyoto",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Kiyomizu-dera%2C_Kyoto%2C_November_2016_-02.jpg/330px-Kiyomizu-dera%2C_Kyoto%2C_November_2016_-02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Kyoto historic Higashiyama district",
+    "attribution": "Martin Falbisoner",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Kyoto"
+  },
+  "japan-kanazawa": {
+    "mediaKey": "japan-kanazawa",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/%E6%9C%9B%E6%B9%96%E5%8F%B0%EF%BC%92.jpg/330px-%E6%9C%9B%E6%B9%96%E5%8F%B0%EF%BC%92.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Kanazawa Kenroku-en and Higashi Chaya",
+    "attribution": "金沢市",
+    "license": "CC BY 2.1 jp",
+    "sourcePage": "https://en.wikipedia.org/wiki/Kanazawa"
+  },
+  "japan-takayama": {
+    "mediaKey": "japan-takayama",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Takayama%27s_Early_Winter_Welcome_%28NE%29.jpg/330px-Takayama%27s_Early_Winter_Welcome_%28NE%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Takayama preserved wooden town, Japanese Alps",
+    "attribution": "Nickaura (Nick Sevarg)",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Takayama%2C_Gifu"
+  },
+  "japan-food": {
+    "mediaKey": "japan-food",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Jisaku_Kaiseki_Ryori_01.jpg/330px-Jisaku_Kaiseki_Ryori_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Seasonal Japanese kaiseki presentation",
+    "attribution": "Wikimedia Commons contributor",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Kaiseki"
+  },
+  "japan-spa": {
+    "mediaKey": "japan-spa",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Onsen_in_Nachikatsuura%2C_Japan.jpg/330px-Onsen_in_Nachikatsuura%2C_Japan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Traditional Japanese geothermal onsen bath",
+    "attribution": "Chris 73",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Onsen"
+  },
+  "korea-seoul": {
+    "mediaKey": "korea-seoul",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/%EC%A4%91%ED%99%94%EC%A0%84%EC%9D%98_%EB%82%AE.jpg/330px-%EC%A4%91%ED%99%94%EC%A0%84%EC%9D%98_%EB%82%AE.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Seoul metropolitan basin and Namsan",
+    "attribution": "Eunmi Park",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Seoul"
+  },
+  "korea-busan": {
+    "mediaKey": "korea-busan",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Busan_City_Haeundae_District_%2801%29.jpg/330px-Busan_City_Haeundae_District_%2801%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Busan coastal district and bay",
+    "attribution": "부산광역시",
+    "license": "KOGL Type 1",
+    "sourcePage": "https://en.wikipedia.org/wiki/Busan"
+  },
+  "korea-stay": {
+    "mediaKey": "korea-stay",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Bukchon_Hanok_Village_01.jpg/330px-Bukchon_Hanok_Village_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Bukchon traditional courtyard district, Seoul",
+    "attribution": "Bgag",
+    "license": "CC0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Bukchon_Hanok_Village"
+  },
+  "korea-food": {
+    "mediaKey": "korea-food",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Gwangjang_Market%2C_Seoul_01.jpg/330px-Gwangjang_Market%2C_Seoul_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Gwangjang covered culinary market, Seoul",
+    "attribution": "Bgag",
+    "license": "CC0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Gwangjang_Market"
+  },
+  "korea-spa": {
+    "mediaKey": "korea-spa",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Jjimjilbang.JPG/330px-Jjimjilbang.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Korean jjimjilbang thermal bathhouse",
+    "attribution": "Wikimedia Commons contributor",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Jjimjilbang"
+  },
+  "malaysia-kl": {
+    "mediaKey": "malaysia-kl",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Bukit_Bintang_junction_in_2024_2.jpg/330px-Bukit_Bintang_junction_in_2024_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Kuala Lumpur city center skyline",
+    "attribution": "Renek78",
+    "license": "CC0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Kuala_Lumpur"
+  },
+  "malaysia-penang": {
+    "mediaKey": "malaysia-penang",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Skyline_of_George_Town%2C_Penang_at_night_Nov2024-29-17.jpg/330px-Skyline_of_George_Town%2C_Penang_at_night_Nov2024-29-17.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "George Town UNESCO shophouses, Penang",
+    "attribution": "HundenvonPenang",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/George_Town%2C_Penang"
+  },
+  "malaysia-stay": {
+    "mediaKey": "malaysia-stay",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Petronas_Towers_Logo.svg/330px-Petronas_Towers_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "KLCC residential and park district",
+    "attribution": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "sourcePage": "https://en.wikipedia.org/wiki/Petronas_Towers"
+  },
+  "malaysia-food": {
+    "mediaKey": "malaysia-food",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Char_kway_teow.jpg/330px-Char_kway_teow.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Penang wok-fried char kway teow",
+    "attribution": "Elizetang",
+    "license": "Public domain",
+    "sourcePage": "https://en.wikipedia.org/wiki/Char_kway_teow"
+  },
+  "malaysia-excursion": {
+    "mediaKey": "malaysia-excursion",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Batu_Caves_stairs_2022-05.jpg/330px-Batu_Caves_stairs_2022-05.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Batu Caves limestone sanctuary, Selangor",
+    "attribution": "Chainwit.",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Batu_Caves"
+  },
+  "singapore-city": {
+    "mediaKey": "singapore-city",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Singapore.svg/330px-Flag_of_Singapore.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Singapore Marina Bay waterfront",
+    "attribution": "Original: Government of Singapore Vector:  Zscout370",
+    "license": "Public domain",
+    "sourcePage": "https://en.wikipedia.org/wiki/Singapore"
+  },
+  "singapore-tiong": {
+    "mediaKey": "singapore-tiong",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Tiong_Bahru_Plaza_2%2C_Jul_06.JPG/960px-Tiong_Bahru_Plaza_2%2C_Jul_06.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "Tiong Bahru Art Deco residential estate",
+    "attribution": "User:Sengkang",
+    "license": "Copyrighted free use",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tiong_Bahru_Plaza_2,_Jul_06.JPG"
+  },
+  "singapore-stay": {
+    "mediaKey": "singapore-stay",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Marina_Bay_Singapore-3499.jpg/330px-Marina_Bay_Singapore-3499.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Marina Bay central district",
+    "attribution": "Bijay Chaurasia",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Marina_Bay%2C_Singapore"
+  },
+  "singapore-food": {
+    "mediaKey": "singapore-food",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Lau_Pa_Sat_Singapore_1.jpg/330px-Lau_Pa_Sat_Singapore_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "UNESCO-listed Singapore hawker centre",
+    "attribution": "kallerna",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Hawker_centre"
+  },
+  "singapore-excursion": {
+    "mediaKey": "singapore-excursion",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg/330px-Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Gardens by the Bay botanical domes",
+    "attribution": "Shiny Things.",
+    "license": "CC BY 2.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Gardens_by_the_Bay"
+  },
+  "thailand-bangkok": {
+    "mediaKey": "thailand-bangkok",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/4Y1A1159_Bangkok_%2833536795515%29.jpg/330px-4Y1A1159_Bangkok_%2833536795515%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Bangkok Chao Phraya riverfront and skyline",
+    "attribution": "Ninara from Helsinki, Finland",
+    "license": "CC BY 2.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Bangkok"
+  },
+  "thailand-chiangmai": {
+    "mediaKey": "thailand-chiangmai",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/0020-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3.jpg/330px-0020-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Chiang Mai northern basin and temples",
+    "attribution": "Nawit science",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Chiang_Mai"
+  },
+  "thailand-stay": {
+    "mediaKey": "thailand-stay",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Sukhumvit.png/330px-Sukhumvit.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Sukhumvit transit corridor, Bangkok",
+    "attribution": "No machine-readable author provided. Waerth assumed (based on copyright claims).",
+    "license": "Public domain",
+    "sourcePage": "https://en.wikipedia.org/wiki/Sukhumvit_Road"
+  },
+  "thailand-food": {
+    "mediaKey": "thailand-food",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Phat_Thai_kung_Chang_Khien_street_stall.jpg/330px-Phat_Thai_kung_Chang_Khien_street_stall.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Classic Thai stir-fried pad thai",
+    "attribution": "Takeaway",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Pad_thai"
+  },
+  "thailand-spa": {
+    "mediaKey": "thailand-spa",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%84%E0%B8%AA%E0%B8%A2%E0%B8%B2%E0%B8%AA%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99.jpg/330px-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%84%E0%B8%AA%E0%B8%A2%E0%B8%B2%E0%B8%AA%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Wat Pho traditional massage school, Bangkok",
+    "attribution": "Mastertongapollo",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Wat_Pho"
+  },
+  "vietnam-hcmc": {
+    "mediaKey": "vietnam-hcmc",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Ho_Chi_Minh_City%2C_City_Hall%2C_2020-01_CN-03.jpg/330px-Ho_Chi_Minh_City%2C_City_Hall%2C_2020-01_CN-03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Ho Chi Minh City District 1 riverfront",
+    "attribution": "Steffen Schmitz (more photos)",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Ho_Chi_Minh_City"
+  },
+  "vietnam-danang": {
+    "mediaKey": "vietnam-danang",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Dragon_Bridge%2C_Da_Nang_during_day_-_20230819_%28cropped%29.jpg/330px-Dragon_Bridge%2C_Da_Nang_during_day_-_20230819_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Da Nang coastal skyline and Han River",
+    "attribution": "Somerset999",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Da_Nang"
+  },
+  "vietnam-stay": {
+    "mediaKey": "vietnam-stay",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Street_Scene_-_Hoi_An_-_Vietnam.JPG/960px-Street_Scene_-_Hoi_An_-_Vietnam.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "caption": "Hội An historic riverside quarter",
+    "attribution": "Adam Jones Adam63",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Street_Scene_-_Hoi_An_-_Vietnam.JPG"
+  },
+  "vietnam-food": {
+    "mediaKey": "vietnam-food",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Bowl_of_Meatball_pho.jpg/330px-Bowl_of_Meatball_pho.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Vietnamese aromatic beef pho",
+    "attribution": "SerraKnightz",
+    "license": "CC BY 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Pho"
+  },
+  "vietnam-excursion": {
+    "mediaKey": "vietnam-excursion",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Ben_Thanh%2C_Ciudad_Ho_Chi_Minh%2C_Vietnam%2C_2013-08-14%2C_DD_01.JPG/330px-Ben_Thanh%2C_Ciudad_Ho_Chi_Minh%2C_Vietnam%2C_2013-08-14%2C_DD_01.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Bến Thành central market, District 1",
+    "attribution": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/B%E1%BA%BFn_Th%C3%A0nh_Market"
+  },
+  "philippines-palawan": {
+    "mediaKey": "philippines-palawan",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/El_Nido_Bay_December_2018.jpg/330px-El_Nido_Bay_December_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "El Nido karst lagoons, Palawan",
+    "attribution": "Kalithecat00",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/El_Nido%2C_Palawan"
+  },
+  "philippines-cebu": {
+    "mediaKey": "philippines-cebu",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Cebu_Cathedral_2024-07-07.jpg/330px-Cebu_Cathedral_2024-07-07.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Cebu metropolitan waterfront",
+    "attribution": "LMP 2001",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Cebu_City"
+  },
+  "philippines-stay": {
+    "mediaKey": "philippines-stay",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Coron_skyline_Tapyas_%28Coron%2C_Palwan%3B_03-16-2024%29.jpg/330px-Coron_skyline_Tapyas_%28Coron%2C_Palwan%3B_03-16-2024%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Coron Island limestone bay, Palawan",
+    "attribution": "Patrickroque01",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Coron%2C_Palawan"
+  },
+  "philippines-food": {
+    "mediaKey": "philippines-food",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Cochinillos-Mercado_de_la_Cebada.jpg/330px-Cochinillos-Mercado_de_la_Cebada.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Visayan roasted lechon",
+    "attribution": "Tamorlan",
+    "license": "CC BY 3.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Suckling_pig"
+  },
+  "philippines-excursion": {
+    "mediaKey": "philippines-excursion",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Puerto-Princesa_Subterranean_River_National_Park-112012.jpg/330px-Puerto-Princesa_Subterranean_River_National_Park-112012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Puerto Princesa subterranean karst river",
+    "attribution": "Ron Van Oers",
+    "license": "CC BY-SA 3.0 igo",
+    "sourcePage": "https://en.wikipedia.org/wiki/Puerto_Princesa_Subterranean_River_National_Park"
+  },
+  "indonesia-ubud": {
+    "mediaKey": "indonesia-ubud",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Ubud_%2849818456887%29.jpg/330px-Ubud_%2849818456887%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Ubud terraced highland valley, Bali",
+    "attribution": "Jorge Franganillo",
+    "license": "CC BY 2.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Ubud"
+  },
+  "indonesia-canggu": {
+    "mediaKey": "indonesia-canggu",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Beach_Club_Canggu.jpg/330px-Beach_Club_Canggu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Canggu southwestern surf coast, Bali",
+    "attribution": "Schweigeblick",
+    "license": "CC BY-SA 4.0",
+    "sourcePage": "https://en.wikipedia.org/wiki/Canggu"
+  },
+  "indonesia-stay": {
+    "mediaKey": "indonesia-stay",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Sanur_Beach.JPG/330px-Sanur_Beach.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Sanur lagoon promenade, Bali",
+    "attribution": "Matt Croxson",
+    "license": "Public domain",
+    "sourcePage": "https://en.wikipedia.org/wiki/Sanur%2C_Bali"
+  },
+  "indonesia-food": {
+    "mediaKey": "indonesia-food",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Plate_of_nasi_campur_%28Mandarin_Oriental_Hotel_Mahapahit%2C_Surabaya%2C_Indonesia%29.png/330px-Plate_of_nasi_campur_%28Mandarin_Oriental_Hotel_Mahapahit%2C_Surabaya%2C_Indonesia%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "caption": "Balinese nasi campur platter",
+    "attribution": "Wikimedia Commons contributor",
+    "license": "Public domain",
+    "sourcePage": "https://en.wikipedia.org/wiki/Nasi_campur"
+  },
+  "indonesia-spa": {
+    "mediaKey": "indonesia-spa",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Uluwatu_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "caption": "Uluwatu limestone headland, Bali",
+    "attribution": "Wikimedia Commons contributor",
+    "license": "CC BY-SA / Public Domain",
+    "sourcePage": "https://en.wikipedia.org/wiki/Uluwatu%2C_Bali"
+  }
+}
