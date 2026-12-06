@@ -33,7 +33,29 @@ export function StaysTab({ country }: { country: CountryDossier }) {
                 {stay.city} · {stay.neighborhood}
               </p>
             </CardHeader>
-            <CardContent className="text-sm text-slate-300">
+            <CardContent className="space-y-3 text-sm text-slate-300">
+              <div className="grid grid-cols-3 gap-2 rounded-lg border border-white/10 bg-[#0A0E14] p-2.5 text-center font-mono text-xs">
+                <div>
+                  <div className="text-[10px] uppercase text-slate-500">Low</div>
+                  <div className="font-semibold text-[#34D399]">
+                    {formatUsd(stay.tierBreakdownUsd.low)}
+                  </div>
+                </div>
+                <div>
+                  <div className="text-[10px] uppercase text-slate-500">Mid</div>
+                  <div className="font-semibold text-slate-100">
+                    {formatUsd(stay.tierBreakdownUsd.mid)}
+                  </div>
+                </div>
+                <div>
+                  <div className="text-[10px] uppercase text-slate-500">
+                    Luxury
+                  </div>
+                  <div className="font-semibold text-[#C9A96E]">
+                    {formatUsd(stay.tierBreakdownUsd.luxury)}
+                  </div>
+                </div>
+              </div>
               <p>{stay.amenitiesNote}</p>
             </CardContent>
           </div>

@@ -87,7 +87,8 @@ describe("AtlasShell — Dark Cartography UI, Overlays, Dossier Tabs & Touch Tar
     ).toBeInTheDocument();
 
     await user.click(screen.getByRole("tab", { name: /Vetted Stays/i }));
-    expect(screen.getByText(/Mimaru Family Aparthotels/i)).toBeInTheDocument();
+    expect(screen.getByText(/MIMARU Suites/i)).toBeInTheDocument();
+    expect(screen.getAllByText(/^Low$/i).length).toBeGreaterThan(0);
 
     await user.click(
       screen.getByRole("tab", { name: /Mastery & Training/i })

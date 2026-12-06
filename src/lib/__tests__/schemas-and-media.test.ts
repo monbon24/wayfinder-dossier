@@ -57,6 +57,14 @@ describe("The Meridian Atlas — Country Schemas, Media Integrity & Zero-Spin In
       expect(country, `Missing country ${slug}`).toBeDefined();
       const parsed = CountryDossierSchema.safeParse(country);
       expect(parsed.success, `Schema validation failed for ${slug}`).toBe(true);
+      expect(country.researchDepth, `Expected deep pass for ${slug}`).toBe("deep");
+      expect(country.vettedStays.length, `Stays < 3 in ${slug}`).toBeGreaterThanOrEqual(3);
+      expect(country.masteryPrograms.length, `Mastery < 5 in ${slug}`).toBeGreaterThanOrEqual(5);
+      expect(country.diningSpasExcursions.length, `Dining/Spa < 5 in ${slug}`).toBeGreaterThanOrEqual(5);
+      expect(country.eventsCalendar.length, `Events < 3 in ${slug}`).toBeGreaterThanOrEqual(3);
+      for (const dse of country.diningSpasExcursions) {
+        expect(dse.menuHighlights.length).toBeGreaterThanOrEqual(2);
+      }
       expect(country.climateByMonth).toHaveLength(12);
       expect(country.lastVerified).toMatch(/^\d{4}-\d{2}-\d{2}$/);
     }

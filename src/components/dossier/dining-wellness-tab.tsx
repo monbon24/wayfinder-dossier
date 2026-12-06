@@ -35,8 +35,20 @@ export function DiningWellnessTab({ country }: { country: CountryDossier }) {
               <CardTitle className="pt-1 text-lg">{item.name}</CardTitle>
               <p className="text-xs text-slate-400">{item.city}</p>
             </CardHeader>
-            <CardContent className="text-sm text-slate-300">
+            <CardContent className="space-y-3 text-sm text-slate-300">
               <p>{item.factualBrief}</p>
+              <div className="rounded-lg border border-white/10 bg-[#0A0E14] p-2.5">
+                <div className="font-mono text-[10px] uppercase tracking-wider text-slate-400">
+                  Menu &amp; Price Highlights
+                </div>
+                <ul className="mt-1.5 space-y-1 font-mono text-[11px] text-slate-200">
+                  {item.menuHighlights.map((line) => (
+                    <li key={line} className="leading-snug">
+                      · {line}
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </CardContent>
           </div>
 

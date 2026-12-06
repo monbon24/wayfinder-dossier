@@ -56,6 +56,11 @@ export function CountryDossierPanel({
             <Badge variant="default" className="font-mono text-[11px]">
               Verified {country.lastVerified}
             </Badge>
+            {country.researchDepth === "deep" && (
+              <Badge variant="emerald" className="font-mono text-[11px]">
+                Deep Verified
+              </Badge>
+            )}
           </div>
 
           <h2 className="font-serif text-3xl font-normal tracking-tight text-slate-50 sm:text-4xl">

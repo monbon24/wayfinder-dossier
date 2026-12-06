@@ -131,6 +131,96 @@ const MEDIA_TARGETS = [
   { mediaKey: "indonesia-stay", wikiTitle: "Sanur, Bali", commonsQuery: "Sanur Bali", caption: "Sanur lagoon promenade, Bali" },
   { mediaKey: "indonesia-food", wikiTitle: "Nasi campur", commonsQuery: "Nasi campur Bali", caption: "Balinese nasi campur platter" },
   { mediaKey: "indonesia-spa", wikiTitle: "Uluwatu, Bali", commonsQuery: "Uluwatu Bali", caption: "Uluwatu limestone headland, Bali" },
+
+  // Expanded Deep-Pass Photography Across All 18 Countries
+  { mediaKey: "portugal-bolhao", wikiTitle: "Mercado do Bolhão", commonsQuery: "Mercado do Bolhao Porto", caption: "Mercado do Bolhão iron-and-stone market hall, Porto" },
+  { mediaKey: "portugal-douro", wikiTitle: "Douro Valley", commonsQuery: "Douro river vineyards", caption: "Douro Valley terraced river corridor" },
+  { mediaKey: "portugal-chiado", wikiTitle: "Chiado", commonsQuery: "Chiado Lisbon", caption: "Chiado district streetscape, Lisbon" },
+
+  { mediaKey: "spain-gracia", wikiTitle: "Gràcia", commonsQuery: "Gracia Barcelona square", caption: "Vila de Gràcia pedestrian plaza, Barcelona" },
+  { mediaKey: "spain-paella", wikiTitle: "Paella", commonsQuery: "Seafood paella Spain", caption: "Spanish saffron seafood paella" },
+  { mediaKey: "spain-sitges", wikiTitle: "Sitges", commonsQuery: "Sitges coast Spain", caption: "Sitges Mediterranean waterfront" },
+  { mediaKey: "spain-poblenou", wikiTitle: "El Poblenou", commonsQuery: "Poblenou Barcelona", caption: "Poblenou innovation and coastal district, Barcelona" },
+
+  { mediaKey: "italy-prati", wikiTitle: "Castel Sant'Angelo", commonsQuery: "Castel Sant'Angelo Rome", caption: "Prati / Tiber corridor near Castel Sant'Angelo" },
+  { mediaKey: "italy-ortigia", wikiTitle: "Ortygia", commonsQuery: "Ortigia Syracuse Sicily", caption: "Ortigia limestone waterfront, Syracuse" },
+  { mediaKey: "italy-cannaregio", wikiTitle: "Cannaregio", commonsQuery: "Cannaregio Venice canal", caption: "Cannaregio residential canal, Venice" },
+  { mediaKey: "italy-carbonara", wikiTitle: "Carbonara", commonsQuery: "Spaghetti alla carbonara Rome", caption: "Roman pasta alla carbonara" },
+
+  { mediaKey: "france-lourmarin", wikiTitle: "Lourmarin", commonsQuery: "Lourmarin Provence", caption: "Lourmarin stone streetscape, Luberon" },
+  { mediaKey: "france-batignolles", wikiTitle: "Montmartre", commonsQuery: "Montmartre Paris streets", caption: "17th/18th arrondissement hillside streets, Paris" },
+  { mediaKey: "france-macaron", wikiTitle: "Macaron", commonsQuery: "French macarons Paris", caption: "Parisian patisserie macarons" },
+  { mediaKey: "france-vaux", wikiTitle: "Vaux-le-Vicomte", commonsQuery: "Chateau de Vaux-le-Vicomte", caption: "Château de Vaux-le-Vicomte estate and gardens" },
+
+  { mediaKey: "uk-kensington", wikiTitle: "South Kensington", commonsQuery: "South Kensington London", caption: "South Kensington museum district, London" },
+  { mediaKey: "uk-stockbridge", wikiTitle: "Dean Village", commonsQuery: "Dean Village Edinburgh", caption: "Water of Leith stone terrace near Stockbridge, Edinburgh" },
+  { mediaKey: "uk-highlands", wikiTitle: "Glen Coe", commonsQuery: "Glencoe Scottish Highlands", caption: "Glen Coe valley, Scottish Highlands" },
+  { mediaKey: "uk-afternoon-tea", wikiTitle: "Tea (meal)", commonsQuery: "British afternoon tea", caption: "Traditional tiered British afternoon tea" },
+
+  { mediaKey: "greece-koukaki", wikiTitle: "Philopappos Monument", commonsQuery: "Philopappos Hill Athens", caption: "Philopappos ridge bordering Koukaki, Athens" },
+  { mediaKey: "greece-varvakios", wikiTitle: "Souvlaki", commonsQuery: "Greek souvlaki pita", caption: "Greek charcoal-grilled souvlaki" },
+  { mediaKey: "greece-delphi", wikiTitle: "Delphi", commonsQuery: "Delphi temple Apollo Greece", caption: "Sanctuary of Apollo at Delphi" },
+  { mediaKey: "greece-chania", wikiTitle: "Chania", commonsQuery: "Chania Venetian harbor Crete", caption: "Chania Venetian harbor, Crete" },
+
+  { mediaKey: "albania-pazari", wikiTitle: "Berat", commonsQuery: "Berat Albania houses", caption: "Berat historic Ottoman stone quarter" },
+  { mediaKey: "albania-himare", wikiTitle: "Himarë", commonsQuery: "Himare Albania beach", caption: "Himarë Ionian cove, Albanian Riviera" },
+  { mediaKey: "albania-kruje", wikiTitle: "Krujë Castle", commonsQuery: "Kruja Castle Albania", caption: "Krujë hillside fortress and bazaar" },
+  { mediaKey: "albania-tavakosi", wikiTitle: "Tavë kosi", commonsQuery: "Tave kosi Albania", caption: "Albanian baked lamb and yogurt tavë kosi" },
+
+  { mediaKey: "slovenia-kobarid", wikiTitle: "Soča", commonsQuery: "Soca River Slovenia", caption: "Soča River alpine gorge, Slovenia" },
+  { mediaKey: "slovenia-kropa", wikiTitle: "Radovljica", commonsQuery: "Radovljica Slovenia", caption: "Radovljica historic square near Kropa" },
+  { mediaKey: "slovenia-postojna", wikiTitle: "Postojna Cave", commonsQuery: "Postojna Cave Slovenia", caption: "Postojna karst cave chamber" },
+  { mediaKey: "slovenia-potica", wikiTitle: "Bled cream cake", commonsQuery: "Kremšnita Bled cake", caption: "Bled cream cake (Kremšnita)" },
+
+  { mediaKey: "mexico-condesa", wikiTitle: "Condesa", commonsQuery: "Parque Mexico Condesa", caption: "Parque México pedestrian boulevard, Condesa" },
+  { mediaKey: "mexico-polanco", wikiTitle: "Polanco, Mexico City", commonsQuery: "Polanco Mexico City", caption: "Polanco avenue corridor, Mexico City" },
+  { mediaKey: "mexico-tacos", wikiTitle: "Tacos al pastor", commonsQuery: "Tacos al pastor Mexico", caption: "Mexico City tacos al pastor" },
+  { mediaKey: "mexico-sayulita", wikiTitle: "Sayulita", commonsQuery: "Sayulita Nayarit beach", caption: "Sayulita Pacific surf bay north of Puerto Vallarta" },
+
+  { mediaKey: "argentina-recoleta", wikiTitle: "Recoleta, Buenos Aires", commonsQuery: "Recoleta Buenos Aires", caption: "Recoleta French-style avenue, Buenos Aires" },
+  { mediaKey: "argentina-santelmo", wikiTitle: "San Telmo, Buenos Aires", commonsQuery: "San Telmo market Buenos Aires", caption: "San Telmo Sunday market corridor, Buenos Aires" },
+  { mediaKey: "argentina-empanada", wikiTitle: "Empanada", commonsQuery: "Argentine empanadas", caption: "Hand-crimped Argentine baked empanadas" },
+  { mediaKey: "argentina-tigre", wikiTitle: "Tigre, Buenos Aires", commonsQuery: "Tigre Delta Argentina", caption: "Paraná River delta waterways at Tigre" },
+
+  { mediaKey: "japan-ebisu", wikiTitle: "Shibuya", commonsQuery: "Ebisu Tokyo", caption: "Ebisu / Shibuya residential-commercial corridor, Tokyo" },
+  { mediaKey: "japan-gion", wikiTitle: "Gion", commonsQuery: "Gion Kyoto wooden street", caption: "Gion preserved wooden machiya quarter, Kyoto" },
+  { mediaKey: "japan-seki", wikiTitle: "Japanese kitchen knife", commonsQuery: "Japanese forged chef knife", caption: "Hand-forged Japanese carbon-steel blade" },
+  { mediaKey: "japan-ramen", wikiTitle: "Ramen", commonsQuery: "Tokyo ramen bowl", caption: "Japanese artisan broth ramen" },
+
+  { mediaKey: "korea-gangnam", wikiTitle: "Gangnam District", commonsQuery: "Gangnam Seoul", caption: "Gangnam commercial corridor, Seoul" },
+  { mediaKey: "korea-hongdae", wikiTitle: "Hongdae, Seoul", commonsQuery: "Hongdae Seoul street", caption: "Hongdae pedestrian district, Seoul" },
+  { mediaKey: "korea-bibimbap", wikiTitle: "Bibimbap", commonsQuery: "Dolsot bibimbap Korea", caption: "Stone-pot dolsot bibimbap" },
+  { mediaKey: "korea-gyeongju", wikiTitle: "Gyeongju", commonsQuery: "Bulguksa Gyeongju Korea", caption: "Gyeongju historic Silla complex" },
+
+  { mediaKey: "malaysia-bangsar", wikiTitle: "Bangsar", commonsQuery: "Bangsar Kuala Lumpur", caption: "Bangsar residential district, Kuala Lumpur" },
+  { mediaKey: "malaysia-laksa", wikiTitle: "Laksa", commonsQuery: "Penang Assam Laksa", caption: "Penang tamarind asam laksa" },
+  { mediaKey: "malaysia-cameron", wikiTitle: "Cameron Highlands", commonsQuery: "Cameron Highlands tea plantation", caption: "Cameron Highlands cool tea terraces" },
+  { mediaKey: "malaysia-kekloksi", wikiTitle: "Kek Lok Si", commonsQuery: "Kek Lok Si Penang", caption: "Kek Lok Si hillside complex, Penang" },
+
+  { mediaKey: "singapore-orchard", wikiTitle: "Orchard Road", commonsQuery: "Orchard Road Singapore", caption: "Orchard Road tree-lined residential corridor" },
+  { mediaKey: "singapore-kampong", wikiTitle: "Kampong Glam", commonsQuery: "Kampong Glam Singapore", caption: "Kampong Glam shophouses, Singapore" },
+  { mediaKey: "singapore-crab", wikiTitle: "Chilli crab", commonsQuery: "Singapore chilli crab", caption: "Singapore mud crab in chilli-tomato glaze" },
+  { mediaKey: "singapore-sentosa", wikiTitle: "Sentosa", commonsQuery: "Sentosa coast Singapore", caption: "Sentosa southern island promenade" },
+
+  { mediaKey: "thailand-nimman", wikiTitle: "Wat Phra Singh", commonsQuery: "Wat Phra Singh Chiang Mai", caption: "Old City Lanna architecture, Chiang Mai" },
+  { mediaKey: "thailand-yaowarat", wikiTitle: "Yaowarat Road", commonsQuery: "Yaowarat Chinatown Bangkok", caption: "Yaowarat Chinatown evening market, Bangkok" },
+  { mediaKey: "thailand-tomyum", wikiTitle: "Tom yum", commonsQuery: "Tom yum kung soup", caption: "Thai aromatic tom yum kung" },
+  { mediaKey: "thailand-krabi", wikiTitle: "Krabi", commonsQuery: "Railay Beach Krabi Thailand", caption: "Andaman Sea karst cliffs, Krabi" },
+
+  { mediaKey: "vietnam-thaodien", wikiTitle: "Landmark 81", commonsQuery: "Ho Chi Minh City riverfront", caption: "Saigon River residential skyline near Thao Dien" },
+  { mediaKey: "vietnam-hanoi", wikiTitle: "Hoan Kiem Lake", commonsQuery: "Hoan Kiem Lake Hanoi", caption: "Hoan Kiem Lake historic core, Hanoi" },
+  { mediaKey: "vietnam-banhmi", wikiTitle: "Bánh mì", commonsQuery: "Vietnamese banh mi", caption: "Crusty Vietnamese bánh mì baguette" },
+  { mediaKey: "vietnam-hue", wikiTitle: "Huế", commonsQuery: "Imperial City Hue Vietnam", caption: "Imperial Citadel of Huế" },
+
+  { mediaKey: "philippines-siargao", wikiTitle: "Siargao", commonsQuery: "Siargao Island Philippines", caption: "Siargao surf coast and palm interior" },
+  { mediaKey: "philippines-mactan", wikiTitle: "Mactan", commonsQuery: "Mactan Island Cebu", caption: "Mactan Island waterfront, Cebu" },
+  { mediaKey: "philippines-halohalo", wikiTitle: "Halo-halo", commonsQuery: "Halo-halo Philippines", caption: "Filipino shaved-ice halo-halo dessert" },
+  { mediaKey: "philippines-bohol", wikiTitle: "Chocolate Hills", commonsQuery: "Chocolate Hills Bohol", caption: "Bohol limestone karst mounds" },
+
+  { mediaKey: "indonesia-uluwatu-temple", wikiTitle: "Uluwatu Temple", commonsQuery: "Pura Luhur Uluwatu Bali", caption: "Pura Luhur Uluwatu clifftop temple" },
+  { mediaKey: "indonesia-nusadua", wikiTitle: "Nusa Dua", commonsQuery: "Nusa Dua Bali beach", caption: "Nusa Dua calm coastal resort zone, Bali" },
+  { mediaKey: "indonesia-satay", wikiTitle: "Satay", commonsQuery: "Balinese sate lilit", caption: "Balinese spiced sate skewers" },
+  { mediaKey: "indonesia-tegallalang", wikiTitle: "Tegallalang", commonsQuery: "Tegallalang rice terraces Ubud", caption: "Tegallalang subak terraced valley north of Ubud" },
 ];
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
